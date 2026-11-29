@@ -3,7 +3,7 @@ Daily: 1 GMB action + weekly rhythm (Mon audit, Tue/Thu/Sat new, Wed/Fri/Sun imp
 
 - [x] 28 Nov TCS iON IDZ Aluva page upgrade (PR #3)
 - [x] 28 Nov Aluva railway station page + lost-URL redirects (PR #4)
-- [x] 29 Nov (improve) WhatsApp + call click dataLayer events + 3 GTM steps (PR #6, waiting)
+- [x] 29 Nov (improve) WhatsApp + call click dataLayer events + 3 GTM steps (PR #6, merged 29 Nov)
 - [ ] 30 Nov (Mon) audit: home FAQ JSON-LD differs from visible text; "staff" on dormitory + budget pages; 24x7 wording; TCS-style duplicate head tags on other pages; SERP check
 - [ ] 1 Dec blog: Sabarimala from Kochi airport (guide, not the GBP post) + point old Sabarimala URL to it
 - [ ] 2 Dec improve budget-stay page ("hostels near cochin international airport" pos ~20)

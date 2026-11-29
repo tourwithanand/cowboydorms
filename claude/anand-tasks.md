@@ -10,5 +10,6 @@
 - [ ] Hospital / Kalady / metro directions
 - [x] (28 Nov) 24-hour arrival confirmed by Anand
 - [ ] (29 Nov) GMB Sunday: send Performance screenshots (Searches; Calls/Directions/Website clicks)
-- [ ] (29 Nov) Merge PR #6, then 3 GTM steps (in PR body)
+- [x] (29 Nov) Merge PR #6
+- [ ] (29 Nov) 3 GTM steps for click events (in PR #6 body)
 - [ ] Ask later: late-night arrival guaranteed or subject to availability?
