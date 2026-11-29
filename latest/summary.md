@@ -1,15 +1,15 @@
 # Search Console summary (sc-domain:cowboydorms.com)
 
-This week: 2026-11-19 to 2026-11-25 · last week: 2026-11-12 to 2026-11-18
+This week: 2026-11-20 to 2026-11-26 · last week: 2026-11-13 to 2026-11-19
 
 ## Segment totals (all queries, this week / last week)
 
 | Segment | Impressions | Clicks |
 |---|---|---|
 | Stay near Cochin airport | 1 / 1 | 0 / 0 |
-| Hostel / dormitory | 165 / 197 | 1 / 2 |
+| Hostel / dormitory | 159 / 183 | 0 / 3 |
 | Short / hourly stay | 1 / 0 | 0 / 0 |
-| Nearby places | 520 / 277 | 0 / 1 |
+| Nearby places | 483 / 338 | 0 / 1 |
 
 ## Stay near Cochin airport
 
@@ -29,8 +29,8 @@ This week: 2026-11-19 to 2026-11-25 · last week: 2026-11-12 to 2026-11-18
 | Keyword | Position (this / last) | Impressions (this / last) | Clicks (this / last) |
 |---|---|---|---|
 | hostel near cochin airport | - / - | - / - | - / - |
-| hostel near kochi airport | 3 / 1 | 4 / 2 | 0 / 0 |
-| dormitory near cochin airport | 5 / 4.6 | 3 / 7 | 0 / 0 |
+| hostel near kochi airport | 4.5 / 1 | 4 / 3 | 0 / 0 |
+| dormitory near cochin airport | 5.5 / 3.9 | 2 / 7 | 0 / 0 |
 | ac dormitory near cochin airport | - / - | - / - | - / - |
 | dorm near kochi airport | - / - | - / - | - / - |
 | backpackers hostel kochi | - / - | - / - | - / - |
@@ -61,23 +61,23 @@ This week: 2026-11-19 to 2026-11-25 · last week: 2026-11-12 to 2026-11-18
 
 ## Quick wins (position 8–20, last 7 days)
 
-- tcs ion digital zone (idz), aluva: position 11.4, 164 impressions
-- tcs ion aluva: position 9.5, 78 impressions
-- ion digital zone idz aluva: position 9.8, 60 impressions
-- st mary's arcade kuttamassery: position 8.7, 59 impressions
-- st mary's arcade ion digital zone: position 8.0, 54 impressions
-- tcs ion digital zone (idz), aluva photos: position 9.7, 28 impressions
+- tcs ion digital zone (idz), aluva: position 11.4, 160 impressions
+- tcs ion aluva: position 9.6, 76 impressions
+- ion digital zone idz aluva: position 9.8, 50 impressions
+- st mary's arcade ion digital zone: position 8.1, 49 impressions
+- st mary's arcade kuttamassery: position 8.6, 46 impressions
+- tcs ion digital zone (idz), aluva photos: position 9.3, 21 impressions
 - st mary's arcade kuttamassery keezhmadu aluva: position 8.3, 18 impressions
-- kuttamassery st mary's arcade: position 9.1, 17 impressions
-- ion digital centre aluva: position 10.9, 16 impressions
-- st mary's arcade aluva: position 8.7, 15 impressions
-- st mary's arcade kuttamassery location: position 8.4, 14 impressions
-- idz aluva: position 10.5, 12 impressions
+- kuttamassery st mary's arcade: position 8.9, 15 impressions
+- ion digital centre aluva: position 10.9, 14 impressions
+- st mary's arcade aluva: position 8.6, 14 impressions
+- st mary's arcade kuttamassery location: position 8.3, 11 impressions
+- idz aluva: position 10.5, 10 impressions
 - ion digital zone idz aluva st marys arcade kuttamassery keezhmadu aluva ernakulam: position 9.4, 8 impressions
 - st marys arcade kuttamassery aluva: position 9.1, 8 impressions
-- aluva exam centre: position 10, 7 impressions
+- aluva exam centre: position 10, 6 impressions
 
-Totals last 7 days: 2 clicks, 852 impressions.
+Totals last 7 days: 1 clicks, 786 impressions.
 
 ## Website enquiries (Google Analytics, same weeks)
 
