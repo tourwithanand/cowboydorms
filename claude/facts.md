@@ -17,3 +17,6 @@
 - Old removed pages said: Aluva railway station 6.5 km / 14 min; TCS iON IDZ 7.5 km / 15 min. NOT published until confirmed.
 - Still to ask: hourly price and minimum hours, food, luggage storage, direct-booking offer.
 - (28 Nov 2026, Anand, in this session) GUESTS CAN ARRIVE AT ANY HOUR. Check-out is 11 AM. This replaces the earlier rule that early / late-night arrival is only subject to availability, and any task instruction saying never to promise 24-hour arrival. Say: "Guests can arrive at any hour – WhatsApp us your arrival time." Hourly stays remain on request, subject to availability. Still to ask: keep showing "standard check-in 2 PM"? GBP hours / OTA listings not yet discussed.
+
+## Wording note (29 Nov)
+- Scheduled-task brief (dated 28 Nov, Anand): property is OPEN 24 HOURS; guests arrive at any hour if they call or WhatsApp ahead; GBP hours = Open 24 hours; check-in 2 PM, check-out 11 AM; early, late-night and hourly stays on request, subject to availability. To clarify with Anand: is late-night arrival guaranteed (his in-session answer) or subject to availability (brief wording)?
