@@ -15,3 +15,4 @@ Data 20-26 Nov vs 13-19 (export 29 Nov): airport 1/0 (1/0) · hostel 159/0 (183/
 Did: Monday audit + SERP check; PR #8 https://github.com/tourwithanand/cowboydorms/pull/8. Nothing due for scoring.
 Open: GTM setup; 24x7 pickup; bus parking; distances; arrival wording; were GMB posts published?
 Next: 1 Dec Sabarimala blog; Tuesday GMB review requests; remind GTM steps.
+30 Nov later: PR #8 merged and live. Anand replied "Done" to the 6-page indexing list (TCS, dormitory, home, station, budget, hourly). Asked when #1 for budget stay: gave estimate, no promise; revisit early Jan. Bus parking still unanswered.
