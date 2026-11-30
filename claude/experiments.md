@@ -10,3 +10,7 @@ budget-stay-near-tcs-ion-aluva, stay-near-aluva-metro-station (28d "cowboy dorms
 Home, budget, hourly, TCS, station pages: "guests can arrive at any hour". Shares pages with E1/E2.
 ## E5 Click tracking (PR #6, made 2026-11-29, merged: 2026-11-29, needs GTM setup)
 Measurement change, not a ranking test. Before (19–25 Nov): no WhatsApp/call events in GA4; form_start 5; GA4 "click" 11.
+## E6 Quick answers + llms.txt (PR #7, merged 2026-11-29)
+Budget page before (20-26 Nov): 77 impr, 0 clicks, pos 10.5. Dormitory page: 125 impr, 6 clicks, pos 6.1. AI Assistant sessions on home: 3.
+## E7 FAQ schema fix (PR #8, made 2026-11-30, merged: pending)
+Before (20-26 Nov): home 178/5/4.5; dormitory 125/6/6.1; hourly 16/0/9.2; budget 77/0/10.5 (impr/clicks/pos). 28d "fresh up rooms near kochi airport" 2/0/11.

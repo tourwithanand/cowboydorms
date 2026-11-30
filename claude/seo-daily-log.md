@@ -10,3 +10,8 @@ Data 19–25 Nov vs 12–18 (export 28 Nov): airport 1/0 (1/0) · hostel 165/1 (
 Did: PR #6 click tracking https://github.com/tourwithanand/cowboydorms/pull/6 (tested in headless Chromium; live GTM not checked). Nothing due for scoring.
 Open: GTM setup; distances; 24x7 pickup; arrival wording; was the 28 Nov GMB post published?
 Next: 30 Nov Monday audit + SERP check.
+## 2026-11-30 (Mon)
+Data 20-26 Nov vs 13-19 (export 29 Nov): airport 1/0 (1/0) · hostel 159/0 (183/3) · short 1/0 (0/0) · nearby 483/0 (338/1). Pages total: TCS 826/2/9.4, dormitory 125/6/6.1. form_start 5 (3).
+Did: Monday audit + SERP check; PR #8 https://github.com/tourwithanand/cowboydorms/pull/8. Nothing due for scoring.
+Open: GTM setup; 24x7 pickup; bus parking; distances; arrival wording; were GMB posts published?
+Next: 1 Dec Sabarimala blog; Tuesday GMB review requests; remind GTM steps.

@@ -13,3 +13,6 @@
 - [x] (29 Nov) Merge PR #6
 - [ ] (29 Nov) 3 GTM steps for click events (in PR #6 body)
 - [ ] Ask later: late-night arrival guaranteed or subject to availability?
+- [ ] (30 Nov) GMB Monday post: Aluva dormitory
+- [ ] (30 Nov) Request indexing: budget + dormitory pages (PR #7)
+- [ ] (30 Nov) Answer: 24x7 airport pickup true? can buses / tempo travellers park? distance + minutes from Aluva station and TCS iON
