@@ -4,4 +4,4 @@
 - 2026-11-28 PR #4 (merged 28 Nov): Aluva railway station page, 4 redirects, footer links, sitemap.
 - 2026-11-29 PR #6 (merged 29 Nov, on Anand's "Merge 6"): track.js pushes whatsapp/call/booking/directions clicks to dataLayer on 11 pages.
 - 2026-11-29 PR #7 (merged 29 Nov, made outside the daily routine): quick-answer blocks on budget + dormitory pages, llms.txt, AI crawler rules.
-- 2026-11-30 PR #8 (open): FAQ schema matches visible text (home, dormitory, hourly), "staff" removed, parking lines = cars and bikes, redirect for old Kalady URL.
+- 2026-11-30 PR #8 (merged 30 Nov, on Anand's "Merge 8"): FAQ schema matches visible text (home, dormitory, hourly), "staff" removed, parking lines = cars and bikes, redirect for old Kalady URL.

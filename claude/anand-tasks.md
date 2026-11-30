@@ -16,3 +16,5 @@
 - [ ] (30 Nov) GMB Monday post: Aluva dormitory
 - [ ] (30 Nov) Request indexing: budget + dormitory pages (PR #7)
 - [ ] (30 Nov) Answer: 24x7 airport pickup true? can buses / tempo travellers park? distance + minutes from Aluva station and TCS iON
+- [x] (30 Nov) Merge PR #8
+- [ ] #8 merged 30 Nov: Request indexing for home + hourly pages (budget + dormitory already on the list)

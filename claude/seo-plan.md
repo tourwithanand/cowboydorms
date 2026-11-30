@@ -4,7 +4,7 @@ Daily: 1 GMB action + weekly rhythm (Mon audit, Tue/Thu/Sat new, Wed/Fri/Sun imp
 - [x] 28 Nov TCS iON IDZ Aluva page upgrade (PR #3)
 - [x] 28 Nov Aluva railway station page + lost-URL redirects (PR #4)
 - [x] 29 Nov (improve) WhatsApp + call click dataLayer events + 3 GTM steps (PR #6, merged 29 Nov)
-- [x] 30 Nov (Mon) audit + SERP check (PR #8: FAQ schema, "staff", parking lines, Kalady old URL). 24x7 pickup wording waits for Anand
+- [x] 30 Nov (Mon) audit + SERP check (PR #8, merged 30 Nov: FAQ schema, "staff", parking lines, Kalady old URL). 24x7 pickup wording waits for Anand
 - [ ] Later: shorten long meta descriptions (home, dormitory, hourly; hourly on 6 Dec)
 - [ ] 1 Dec blog: Sabarimala from Kochi airport (guide, not the GBP post) + point old Sabarimala URL to it
 - [ ] 2 Dec improve budget-stay page ("hostels near cochin international airport" pos ~20)
