@@ -21,3 +21,6 @@
 ## Wording note (29 Nov)
 - Scheduled-task brief (dated 28 Nov, Anand): property is OPEN 24 HOURS; guests arrive at any hour if they call or WhatsApp ahead; GBP hours = Open 24 hours; check-in 2 PM, check-out 11 AM; early, late-night and hourly stays on request, subject to availability. To clarify with Anand: is late-night arrival guaranteed (his in-session answer) or subject to availability (brief wording)?
 - (30 Nov) To confirm: PR #8 changes "buses" parking lines to cars and bikes only – can buses / tempo travellers park?
+- (30 Nov 2026, Anand) 24x7 AIRPORT PICKUP is available (price not confirmed – don't say free).
+- (30 Nov 2026, Anand) Parking: tempo travellers CAN park; buses CANNOT (cars and bikes yes; no trucks).
+- (30 Nov 2026, Anand) Distance from TCS iON IDZ Aluva: 6 km. From Aluva: 7 km (asked about Aluva station). Travel times not confirmed.

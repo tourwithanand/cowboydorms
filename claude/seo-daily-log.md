@@ -16,3 +16,4 @@ Did: Monday audit + SERP check; PR #8 https://github.com/tourwithanand/cowboydor
 Open: GTM setup; 24x7 pickup; bus parking; distances; arrival wording; were GMB posts published?
 Next: 1 Dec Sabarimala blog; Tuesday GMB review requests; remind GTM steps.
 30 Nov later: PR #8 merged and live. Anand replied "Done" to the 6-page indexing list (TCS, dormitory, home, station, budget, hourly). Asked when #1 for budget stay: gave estimate, no promise; revisit early Jan. Bus parking still unanswered.
+30 Nov: Anand confirmed 24x7 pickup, tempo (not bus) parking, TCS 6 km, Aluva 7 km. Opened a facts PR (waiting for merge).

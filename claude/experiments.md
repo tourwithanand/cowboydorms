@@ -14,3 +14,5 @@ Measurement change, not a ranking test. Before (19–25 Nov): no WhatsApp/call e
 Budget page before (20-26 Nov): 77 impr, 0 clicks, pos 10.5. Dormitory page: 125 impr, 6 clicks, pos 6.1. AI Assistant sessions on home: 3.
 ## E7 FAQ schema fix (PR #8, made 2026-11-30, merged: 2026-11-30)
 Before (20-26 Nov): home 178/5/4.5; dormitory 125/6/6.1; hourly 16/0/9.2; budget 77/0/10.5 (impr/clicks/pos). 28d "fresh up rooms near kochi airport" 2/0/11.
+## E8 Confirmed distances, 24x7 pickup, tempo parking (PR #9, made 2026-11-30, merged: pending)
+Shares pages with E1, E2, E7. Before (20-26 Nov): TCS 826 impr/2 clicks/pos 9.4; station page 6/0/3.5.
