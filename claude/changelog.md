@@ -6,3 +6,4 @@
 - 2026-11-29 PR #7 (merged 29 Nov, made outside the daily routine): quick-answer blocks on budget + dormitory pages, llms.txt, AI crawler rules.
 - 2026-11-30 PR #8 (merged 30 Nov, on Anand's "Merge 8"): FAQ schema matches visible text (home, dormitory, hourly), "staff" removed, parking lines = cars and bikes, redirect for old Kalady URL.
 - 2026-11-30 PR #9 (open): 6 km TCS / 7 km Aluva, 24x7 airport pickup, tempo traveller parking.
+- 2026-12-01 PR #10 (open): Sabarimala from Kochi Airport guide; old Sabarimala URL redirect; blog box text colour and card spacing.

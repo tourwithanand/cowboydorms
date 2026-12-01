@@ -17,3 +17,11 @@ Open: GTM setup; 24x7 pickup; bus parking; distances; arrival wording; were GMB 
 Next: 1 Dec Sabarimala blog; Tuesday GMB review requests; remind GTM steps.
 30 Nov later: PR #8 merged and live. Anand replied "Done" to the 6-page indexing list (TCS, dormitory, home, station, budget, hourly). Asked when #1 for budget stay: gave estimate, no promise; revisit early Jan. Bus parking still unanswered.
 30 Nov: Anand confirmed 24x7 pickup, tempo (not bus) parking, TCS 6 km, Aluva 7 km. Opened a facts PR (waiting for merge).
+## 2026-12-01 (Tue)
+Data 21-27 Nov vs 14-20 (export 30 Nov), impr/clicks: airport 1/0 (1/0) · hostel 149/1 (195/2) · short 1/0 (0/0) · nearby 446/0 (426/1). Total 712 impr, 1 click. form_start 3 (3). TCS page 747/3/9.3.
+Best positions: "cochin airport room booking" 2 (1 impr); "hostel near kochi airport" 3.8; "kochi fresh up rooms" 2 (1 impr); "angamaly dormitory rooms" 2.5.
+Nothing due for scoring (first: 19 Dec).
+Did: PR #10 Sabarimala guide https://github.com/tourwithanand/cowboydorms/pull/10 (subscribed). #9 still open.
+Facts to recheck: season dates against official notice; KSRTC airport bus (DT Next 20 Nov only).
+Open: GTM setup; bus parking answered; arrival wording (brief 28 Nov wording used); were GMB posts of 28/30 Nov published?
+Next: 2 Dec improve budget-stay page (after #9 is merged, to avoid clashes).
