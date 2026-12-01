@@ -19,6 +19,8 @@
 - [x] (30 Nov) Merge PR #8
 - [x] #8 merged 30 Nov: Request indexing for home + hourly pages (budget + dormitory already on the list) (done 30 Nov)
 - [ ] (1 Dec) GMB Tuesday: send review request WhatsApp to yesterday's guests; paste new reviews for replies
-- [ ] (1 Dec) Merge #9 and #10
+- [x] (1 Dec) Merge #10
+- [ ] (1 Dec) Merge #9
+- [ ] #10 merged 1 Dec: Request indexing for /blog/sabarimala-from-kochi-airport-guide.html
 - [ ] (1 Dec) GTM: 3 steps for WhatsApp/call click events (resent 1 Dec)
 - [ ] (1 Dec) Answer: hourly price and minimum hours, luggage storage, direct-booking offer
