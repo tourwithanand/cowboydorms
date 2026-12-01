@@ -21,4 +21,4 @@
 - [ ] (1 Dec) GMB Tuesday: send review request WhatsApp to yesterday's guests; paste new reviews for replies
 - [ ] (1 Dec) Merge #9 and #10
 - [ ] (1 Dec) GTM: 3 steps for WhatsApp/call click events (resent 1 Dec)
-- [ ] (1 Dec) Bing Webmaster Tools import (resent 1 Dec)
+- [ ] (1 Dec) Answer: hourly price and minimum hours, luggage storage, direct-booking offer
