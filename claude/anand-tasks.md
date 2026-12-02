@@ -25,5 +25,5 @@
 - [ ] #10 merged 1 Dec: Request indexing for /blog/sabarimala-from-kochi-airport-guide.html
 - [ ] (1 Dec) GTM: 3 steps for WhatsApp/call click events (resent 1 Dec)
 - [ ] (1 Dec) Answer: hourly price and minimum hours, luggage storage, direct-booking offer
-- [ ] (2 Dec) #14 merged 2 Dec: Request indexing for /budget-stay-near-cochin-airport.html
+- [x] (2 Dec) #14 merged 2 Dec: Request indexing (done 2 Dec) for /budget-stay-near-cochin-airport.html
 - [ ] (2 Dec) GMB Wednesday: take and upload 5 photos (list sent)
