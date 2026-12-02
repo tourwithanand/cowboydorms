@@ -1,8 +1,8 @@
 event,this_week,last_week
-page_view,76,47
-session_start,43,38
-user_engagement,43,28
-first_visit,24,30
-click,9,8
-scroll,9,10
+page_view,79,47
+session_start,45,38
+user_engagement,44,27
+first_visit,23,31
+scroll,9,9
+click,8,9
 form_start,3,4
