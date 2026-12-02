@@ -7,7 +7,7 @@ Daily: 1 GMB action + weekly rhythm (Mon audit, Tue/Thu/Sat new, Wed/Fri/Sun imp
 - [x] 30 Nov (Mon) audit + SERP check (PR #8, merged 30 Nov: FAQ schema, "staff", parking lines, Kalady old URL). 24x7 pickup wording waits for Anand
 - [ ] Later: shorten long meta descriptions (home, dormitory, hourly; hourly on 6 Dec)
 - [x] 1 Dec blog: Sabarimala from Kochi airport + old Sabarimala URL points to it (PR #10, merged 1 Dec)
-- [x] 2 Dec improve budget-stay page (PR #14, waiting for merge)
+- [x] 2 Dec improve budget-stay page (PR #14, merged 2 Dec)
 - [ ] 3 Dec blog: where to stay near Kochi airport for one night
 - [ ] 4 Dec improve dormitory page ("dormitory near kochi airport" ~6)
 - [ ] 5 Dec blog: late-night arrival at Kochi airport

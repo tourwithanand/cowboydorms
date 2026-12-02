@@ -18,5 +18,5 @@ Before (20-26 Nov): home 178/5/4.5; dormitory 125/6/6.1; hourly 16/0/9.2; budget
 Shares pages with E1, E2, E7. Before (20-26 Nov): TCS 826 impr/2 clicks/pos 9.4; station page 6/0/3.5.
 ## E9 Sabarimala guide (PR #10, made 2026-12-01, merged: 2026-12-01)
 Page /blog/sabarimala-from-kochi-airport-guide.html. Target "sabarimala from kochi airport", "stay near sabarimala kochi airport". Before (21-27 Nov): no Sabarimala queries in queries_7d; old URL 28d: 3 impr (query "cowboy dorms aluva", pos 2).
-## E10 Budget page hostel-intent upgrade (PR #14, made 2026-12-02, merge: pending)
+## E10 Budget page hostel-intent upgrade (PR #14, made 2026-12-02, merged: 2026-12-02)
 Page /budget-stay-near-cochin-airport.html. Targets: "hostels near cochin international airport" (28d 26 impr, pos ~22), "dormitory near kochi airport" (26 impr, 12.2), "kochi airport dormitory" (5, 13.4). Before (22-28 Nov): page 84 impr / 0 clicks / pos 11.5. Change: title/description, use-case section with internal links, 4 FAQs + schema, Tour With Anand link. Score from 23 Dec (21 days after merge).
