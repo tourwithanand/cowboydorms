@@ -25,3 +25,9 @@ Did: PR #10 Sabarimala guide https://github.com/tourwithanand/cowboydorms/pull/1
 Facts to recheck: season dates against official notice; KSRTC airport bus (DT Next 20 Nov only).
 Open: GTM setup; bus parking answered; arrival wording (brief 28 Nov wording used); were GMB posts of 28/30 Nov published?
 Next: 2 Dec improve budget-stay page (after #9 is merged, to avoid clashes).
+## 2026-12-02 (Wed, improve)
+Data 22-28 Nov vs 15-21 (export 1 Dec), impr/clicks: airport 1/0 (1/0) · hostel 161/1 (187/2) · short 1/0 (0/0) · nearby 630/0 (463/1). Total 946 impr, 1 click. form_start 3 (4). Organic sessions 32.
+Best positions: "hostel near kochi airport" 3.8; "dormitory near cochin airport" 5.8.
+Did: PR #14 budget page https://github.com/tourwithanand/cowboydorms/pull/14. No open PRs at start. Nothing due for scoring (first 19 Dec).
+Open: GTM click-event setup; hourly price/min hours; luggage storage; direct-booking offer; were 28/30 Nov GMB posts published?
+Next: 3 Dec blog: where to stay near Kochi airport for one night.
