@@ -20,5 +20,5 @@ Shares pages with E1, E2, E7. Before (20-26 Nov): TCS 826 impr/2 clicks/pos 9.4;
 Page /blog/sabarimala-from-kochi-airport-guide.html. Target "sabarimala from kochi airport", "stay near sabarimala kochi airport". Before (21-27 Nov): no Sabarimala queries in queries_7d; old URL 28d: 3 impr (query "cowboy dorms aluva", pos 2).
 ## E10 Budget page hostel-intent upgrade (PR #14, made 2026-12-02, merged: 2026-12-02)
 Page /budget-stay-near-cochin-airport.html. Targets: "hostels near cochin international airport" (28d 26 impr, pos ~22), "dormitory near kochi airport" (26 impr, 12.2), "kochi airport dormitory" (5, 13.4). Before (22-28 Nov): page 84 impr / 0 clicks / pos 11.5. Change: title/description, use-case section with internal links, 4 FAQs + schema, Tour With Anand link. Score from 23 Dec (21 days after merge).
-## E11 One-night guide (PR #15, made 2026-12-03, merge date: pending)
-Page /blog/where-to-stay-near-kochi-airport-for-one-night.html. Targets "hostel near kochi airport one night", "stay near cochin airport", "where to stay near kochi airport". Before (22-28 Nov): group 1 = 1 impr / 0 clicks; "hostel near kochi airport" pos 3.8 (5 impr). Score 21 days after merge.
+## E11 One-night guide (PR #15, made 2026-12-03, merged: 2026-12-03)
+Page /blog/where-to-stay-near-kochi-airport-for-one-night.html. Targets "hostel near kochi airport one night", "stay near cochin airport", "where to stay near kochi airport". Before (22-28 Nov): group 1 = 1 impr / 0 clicks; "hostel near kochi airport" pos 3.8 (5 impr). Score from 24 Dec (21 days after merge).
