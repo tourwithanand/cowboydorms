@@ -8,3 +8,4 @@
 - 2026-11-30 PR #9 (merged 1 Dec, on Anand's "Merge 9"): 6 km TCS / 7 km Aluva, 24x7 airport pickup, tempo traveller parking.
 - 2026-12-01 PR #10 (merged 1 Dec, on Anand's "Merge 10"): Sabarimala from Kochi Airport guide; old Sabarimala URL redirect; blog box text colour and card spacing.
 - 2026-12-02 PR #14: budget-stay page: "Hostel & Budget Stay" title, hostel-near-CIAL section, 4 FAQs + schema, taxi cross-link, duplicate head cleaned (not merged yet).
+- 2026-12-03 PR #15: guide "Where to stay near Kochi Airport for one night" + blog index, sitemap, llms.txt (not merged yet).

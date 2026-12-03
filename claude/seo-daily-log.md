@@ -31,3 +31,8 @@ Best positions: "hostel near kochi airport" 3.8; "dormitory near cochin airport"
 Did: PR #14 budget page https://github.com/tourwithanand/cowboydorms/pull/14. No open PRs at start. Nothing due for scoring (first 19 Dec).
 Open: GTM click-event setup; hourly price/min hours; luggage storage; direct-booking offer; were 28/30 Nov GMB posts published?
 Next: 3 Dec blog: where to stay near Kochi airport for one night.
+## 2026-12-03 (Thu, new content)
+Data 23-29 Nov vs 16-22 (export 2 Dec), impr/clicks: airport 1/0 (0/0) · hostel 174/1 (189/2) · short 1/0 (0/0) · nearby 595/0 (569/1). Total 908 impr, 1 click. form_start 3 (4). Organic sessions 33. TCS page still pos ~9-11, ~200 impr/day-group.
+Did: PR #15 one-night guide https://github.com/tourwithanand/cowboydorms/pull/15. No open PRs at start. Nothing due for scoring (first 19 Dec).
+Open: GTM click events; hourly price/min hours; luggage storage; direct-booking offer; were 28/30 Nov/2 Dec GMB items done? #14 indexing done.
+Next: 4 Dec improve dormitory page.
