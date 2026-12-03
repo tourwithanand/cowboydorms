@@ -31,3 +31,4 @@
 - [ ] (3 Dec) #15 once merged: Request indexing for /blog/where-to-stay-near-kochi-airport-for-one-night.html
 - [ ] (3 Dec) Bing Webmaster Tools import (reminder, 3rd time)
 - [x] (3 Dec) Merge #15 (done)
+- [x] (3 Dec) Request indexing for one-night guide (done by Anand)
