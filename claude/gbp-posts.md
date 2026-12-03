@@ -7,3 +7,4 @@
 - 2026-12-02 (Wed): photo day, no post. Asked for 5 photos (night entrance sign, bunk + locker, bathroom, parking with car and bike, nutmeg plantation next to dorm).
 - 2026-12-03 (Thu) drafted: Sabarimala season + late arrival/rest post, links to Sabarimala guide (utm_campaign=gbp_post). Not yet confirmed posted.
 - 2026-12-03 update: same post, photo = night view (cowboy-dorms-backpackers-hostel-cochin-aiport-night-view.jpeg), link = new one-night guide.
+- 2026-12-03 PUBLISHED by Claude on Anand's request via Windsor (post id 8575578382026116015, night-view photo, LEARN_MORE to one-night guide). State was PROCESSING.

@@ -27,7 +27,7 @@
 - [ ] (1 Dec) Answer: hourly price and minimum hours, luggage storage, direct-booking offer
 - [x] (2 Dec) #14 merged 2 Dec: Request indexing (done 2 Dec) for /budget-stay-near-cochin-airport.html
 - [ ] (2 Dec) GMB Wednesday: take and upload 5 photos (list sent)
-- [ ] (3 Dec) GMB Thursday: Sabarimala season / late arrival post
+- [x] (3 Dec) GMB Thursday post (published by Claude)
 - [ ] (3 Dec) #15 once merged: Request indexing for /blog/where-to-stay-near-kochi-airport-for-one-night.html
 - [ ] (3 Dec) Bing Webmaster Tools import (reminder, 3rd time)
 - [x] (3 Dec) Merge #15 (done)
