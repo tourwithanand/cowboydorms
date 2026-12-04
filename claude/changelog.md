@@ -11,3 +11,4 @@
 - 2026-12-03 PR #15: guide "Where to stay near Kochi Airport for one night" + blog index, sitemap, llms.txt (not merged yet).
 - 2026-12-03 PR #15 merged on Anand's "Merge 15".
 - 2026-12-04 (Fri) PR #16 dormitory page improved.
+- 2026-12-04: PR #16 merged and live. Anand to Request indexing for /dormitory-near-cochin-airport.html.
