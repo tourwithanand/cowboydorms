@@ -36,3 +36,8 @@ Data 23-29 Nov vs 16-22 (export 2 Dec), impr/clicks: airport 1/0 (0/0) · hostel
 Did: PR #15 one-night guide https://github.com/tourwithanand/cowboydorms/pull/15. No open PRs at start. Nothing due for scoring (first 19 Dec).
 Open: GTM click events; hourly price/min hours; luggage storage; direct-booking offer; were 28/30 Nov/2 Dec GMB items done? #14 indexing done.
 Next: 4 Dec improve dormitory page.
+## 2026-12-04 (Fri, improve)
+Data 24-30 Nov vs 17-23 (export 1 Dec), impr/clicks: airport 10/0 (0/0) · hostel 190/1 (186/1) · short 4/0 (0/0) · nearby 611/0 (487/0). TCS quick win pos 11 (198 impr).
+Did: PR #16 https://github.com/tourwithanand/cowboydorms/pull/16 dormitory page. Nothing due for scoring (first 19 Dec).
+Open: GTM click events; hourly price; luggage; direct-booking offer; Bing.
+Next: 5 Dec blog: late-night arrival at Kochi airport.

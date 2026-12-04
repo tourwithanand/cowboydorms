@@ -9,7 +9,7 @@ Daily: 1 GMB action + weekly rhythm (Mon audit, Tue/Thu/Sat new, Wed/Fri/Sun imp
 - [x] 1 Dec blog: Sabarimala from Kochi airport + old Sabarimala URL points to it (PR #10, merged 1 Dec)
 - [x] 2 Dec improve budget-stay page (PR #14, merged 2 Dec)
 - [x] 3 Dec blog: where to stay near Kochi airport for one night (PR #15)
-- [ ] 4 Dec improve dormitory page ("dormitory near kochi airport" ~6)
+- [x] 4 Dec improve dormitory page (PR #16)
 - [ ] 5 Dec blog: late-night arrival at Kochi airport
 - [ ] 6 Dec improve hourly page ("fresh up rooms near kochi airport" ~11)
 - [x] llms.txt (PR #7)

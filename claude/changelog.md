@@ -10,3 +10,4 @@
 - 2026-12-02 PR #14: budget-stay page: "Hostel & Budget Stay" title, hostel-near-CIAL section, 4 FAQs + schema, taxi cross-link, duplicate head cleaned (not merged yet).
 - 2026-12-03 PR #15: guide "Where to stay near Kochi Airport for one night" + blog index, sitemap, llms.txt (not merged yet).
 - 2026-12-03 PR #15 merged on Anand's "Merge 15".
+- 2026-12-04 (Fri) PR #16 dormitory page improved.

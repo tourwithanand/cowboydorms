@@ -32,3 +32,5 @@
 - [ ] (3 Dec) Bing Webmaster Tools import (reminder, 3rd time)
 - [x] (3 Dec) Merge #15 (done)
 - [x] (3 Dec) Request indexing for one-night guide (done by Anand)
+- [ ] (4 Dec) GMB Friday: profile description update; #16 once merged: Request indexing for /dormitory-near-cochin-airport.html
+- [ ] (4 Dec) Bing Webmaster Tools import (4th reminder)
