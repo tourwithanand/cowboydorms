@@ -24,3 +24,4 @@
 - (30 Nov 2026, Anand) 24x7 AIRPORT PICKUP is available (price not confirmed – don't say free).
 - (30 Nov 2026, Anand) Parking: tempo travellers CAN park; buses CANNOT (cars and bikes yes; no trucks).
 - (30 Nov 2026, Anand) Distance from TCS iON IDZ Aluva: 6 km. From Aluva: 7 km (asked about Aluva station). Travel times not confirmed.
+- (2026-12-05, Anand) Parking for cars and bikes is FREE.
