@@ -10,7 +10,7 @@ Daily: 1 GMB action + weekly rhythm (Mon audit, Tue/Thu/Sat new, Wed/Fri/Sun imp
 - [x] 2 Dec improve budget-stay page (PR #14, merged 2 Dec)
 - [x] 3 Dec blog: where to stay near Kochi airport for one night (PR #15)
 - [x] 4 Dec improve dormitory page (PR #16)
-- [ ] 5 Dec blog: late-night arrival at Kochi airport
+- [x] 5 Dec blog: late-night arrival at Kochi airport (PR #21)
 - [ ] 6 Dec improve hourly page ("fresh up rooms near kochi airport" ~11)
 - [x] llms.txt (PR #7)
 - [ ] openingHours + areaServed + map + directions on every page

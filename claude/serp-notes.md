@@ -8,3 +8,4 @@
 - "hostel near Kochi airport one night": Hostelz, Justdial, Goibibo -> 3 Dec blog.
 - "Cowboy Dorms Aluva reviews": dorms.com, trustindex.io, Hostelz.
 - "People also ask" not available with this tool.
+## 2026-12-05 "kochi airport late night arrival where to stay" (US web search): Agoda, Booking.com airport page, Hotels.com/Expedia lists (0484 Aero Lounge, Flora Airport Hotel). No guide for late-night arrival -> gap our new post fills.

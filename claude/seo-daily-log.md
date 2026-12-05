@@ -41,3 +41,8 @@ Data 24-30 Nov vs 17-23 (export 1 Dec), impr/clicks: airport 10/0 (0/0) · hoste
 Did: PR #16 https://github.com/tourwithanand/cowboydorms/pull/16 dormitory page. Nothing due for scoring (first 19 Dec).
 Open: GTM click events; hourly price; luggage; direct-booking offer; Bing.
 Next: 5 Dec blog: late-night arrival at Kochi airport.
+## 2026-12-05 (Sat, new content)
+Data 25 Nov-1 Dec vs 18-24 (export 4 Dec), impr/clicks: airport 98/0 (0/0) · hostel 221/4 (181/1) · short 3/1 (1/0) · nearby 594/0 (526/0). form_start 4 (3). Organic sessions 53. WhatsApp/call events not in the GA4 export yet.
+Did: PR #21 late-night arrival guide https://github.com/tourwithanand/cowboydorms/pull/21. No open PRs at start (#18-#20 merged 4 Dec). Nothing due for scoring (first 19 Dec).
+Open: GTM click events; hourly price; luggage; direct-booking offer; Bing (5th reminder); Aluva/Angamaly/Kalady directions.
+Next: 6 Dec improve hourly page + shorten meta descriptions.
