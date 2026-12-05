@@ -13,3 +13,4 @@
 - 2026-12-04 (Fri) PR #16 dormitory page improved.
 - 2026-12-04: PR #16 merged and live. Anand to Request indexing for /dormitory-near-cochin-airport.html.
 - 2026-12-05 PR #21: late-night arrival at Kochi Airport guide (blog + index + sitemap).
+- 2026-12-05 PR #21 merged by Anand's request.

@@ -34,5 +34,5 @@
 - [x] (3 Dec) Request indexing for one-night guide (done by Anand)
 - [ ] (4 Dec) GMB Friday: profile description update; #16 once merged: Request indexing for /dormitory-near-cochin-airport.html
 - [ ] (4 Dec) Bing Webmaster Tools import (4th reminder)
-- [ ] (5 Dec) GMB Saturday post: late-night arrival Q&A; #21 once merged: Request indexing for /blog/late-night-arrival-kochi-airport-where-to-sleep.html
+- [ ] (5 Dec) GMB Saturday post: late-night arrival Q&A; #21 MERGED 5 Dec: Request indexing for /blog/late-night-arrival-kochi-airport-where-to-sleep.html
 - [ ] (5 Dec) Review request messages; Bing Webmaster Tools import (5th reminder)
