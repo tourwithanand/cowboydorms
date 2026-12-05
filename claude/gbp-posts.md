@@ -10,3 +10,4 @@
 - 2026-12-03 PUBLISHED by Claude on Anand's request via Windsor (post id 8575578382026116015, night-view photo, LEARN_MORE to one-night guide). State was PROCESSING.
 - 2026-12-04 (Fri) GMB: profile check – description text with places + use cases (sent).
 - 2026-12-05 (Sat) drafted: "I land at Kochi airport at 2 am - can I check in?" (Q&A post, links to late-night guide, utm_campaign=gbp_post). Not yet confirmed posted.
+- 2026-12-05 (Sat) SECOND draft (scheduled run, different topic from the 2 am Q&A draft above): "Do you do airport drop? Where do I park?" (airport drop on request Rs 100 bike / Rs 300 car, parking cars+bikes, check-in 2 PM / check-out 11 AM). Photo: https://cowboydorms.com/blog/images/airport-drop-car-cowboy-dorms.jpg (plate already blurred; 4:3, fits IG). GSC demand: dormitory near kochi/cochin airport, TCS iON Aluva. Button: Learn more -> https://cowboydorms.com/dormitory-near-cochin-airport.html. Not yet posted.
