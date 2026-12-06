@@ -39,3 +39,4 @@
 - [ ] (6 Dec) PR #22 merge, then Request indexing for /blog/sabarimala-from-kochi-airport-guide.html
 - [ ] (6 Dec) Bing Webmaster Tools import (6th reminder)
 - [ ] (6 Dec) GMB Sunday: nothing needed (Claude read Performance from Windsor)
+- [x] (6 Dec) Merge #22 (done); Request indexing for /blog/sabarimala-from-kochi-airport-guide.html
