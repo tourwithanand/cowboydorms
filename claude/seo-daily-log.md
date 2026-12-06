@@ -46,3 +46,9 @@ Data 25 Nov-1 Dec vs 18-24 (export 4 Dec), impr/clicks: airport 98/0 (0/0) · ho
 Did: PR #21 late-night arrival guide https://github.com/tourwithanand/cowboydorms/pull/21. No open PRs at start (#18-#20 merged 4 Dec). Nothing due for scoring (first 19 Dec).
 Open: GTM click events; hourly price; luggage; direct-booking offer; Bing (5th reminder); Aluva/Angamaly/Kalady directions.
 Next: 6 Dec improve hourly page + shorten meta descriptions.
+## 2026-12-06 (Sun, improve + weekly GBP review)
+GSC 27 Nov–3 Dec: 27 clicks, 2,503 impr (22–26 Nov, 5 days: 7 / 861). Clicks 11 on 1 Dec, 5/day on 2–3 Dec. GBP 7d: impr 1,206, calls 14, web 3, directions 58.
+Biggest movers: Sabarimala queries (sabarimala nearest airport 212 impr pos 11.4); Aluva dormitory cluster pos 5–13; TCS iON cluster pos 3.5–9 but ~0 clicks (CTR problem).
+Did: PR #22 https://github.com/tourwithanand/cowboydorms/pull/22 Sabarimala nearest-airport block (changed plan: hourly page + meta shortening moved because Sabarimala has the most impressions). Fixed accidental mem gitlink in PR before finishing.
+Open: GTM click events; Bing (6th reminder); hourly price; luggage; direct-booking offer; meta descriptions >160 chars on 9 pages.
+Next: 7 Dec Mon audit + SERP check; later TCS title CTR test, hourly page.

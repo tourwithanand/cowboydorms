@@ -36,3 +36,6 @@
 - [ ] (4 Dec) Bing Webmaster Tools import (4th reminder)
 - [ ] (5 Dec) GMB Saturday post: late-night arrival Q&A; #21 MERGED 5 Dec: Request indexing for /blog/late-night-arrival-kochi-airport-where-to-sleep.html
 - [ ] (5 Dec) Review request messages; Bing Webmaster Tools import (5th reminder)
+- [ ] (6 Dec) PR #22 merge, then Request indexing for /blog/sabarimala-from-kochi-airport-guide.html
+- [ ] (6 Dec) Bing Webmaster Tools import (6th reminder)
+- [ ] (6 Dec) GMB Sunday: nothing needed (Claude read Performance from Windsor)

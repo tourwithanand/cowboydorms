@@ -5,13 +5,13 @@ Daily: 1 GMB action + weekly rhythm (Mon audit, Tue/Thu/Sat new, Wed/Fri/Sun imp
 - [x] 28 Nov Aluva railway station page + lost-URL redirects (PR #4)
 - [x] 29 Nov (improve) WhatsApp + call click dataLayer events + 3 GTM steps (PR #6, merged 29 Nov)
 - [x] 30 Nov (Mon) audit + SERP check (PR #8, merged 30 Nov: FAQ schema, "staff", parking lines, Kalady old URL). 24x7 pickup wording waits for Anand
-- [ ] Later: shorten long meta descriptions (home, dormitory, hourly; hourly on 6 Dec)
+- [ ] Later: shorten long meta descriptions (9 pages >160 chars: home, about, budget-room, budget-stay, hourly, TCS, 3 blogs)
 - [x] 1 Dec blog: Sabarimala from Kochi airport + old Sabarimala URL points to it (PR #10, merged 1 Dec)
 - [x] 2 Dec improve budget-stay page (PR #14, merged 2 Dec)
 - [x] 3 Dec blog: where to stay near Kochi airport for one night (PR #15)
 - [x] 4 Dec improve dormitory page (PR #16)
 - [x] 5 Dec blog: late-night arrival at Kochi airport (PR #21)
-- [ ] 6 Dec improve hourly page ("fresh up rooms near kochi airport" ~11)
+- [ ] hourly page improve (moved from 6 Dec; 6 Dec did Sabarimala PR #22 instead)
 - [x] llms.txt (PR #7)
 - [ ] openingHours + areaServed + map + directions on every page
 - [ ] Aluva metro page (replace redirect); Angamaly, Kalady, Athani sections (needs Anand's directions)
