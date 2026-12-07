@@ -52,3 +52,9 @@ Biggest movers: Sabarimala queries (sabarimala nearest airport 212 impr pos 11.4
 Did: PR #22 https://github.com/tourwithanand/cowboydorms/pull/22 Sabarimala nearest-airport block (changed plan: hourly page + meta shortening moved because Sabarimala has the most impressions). Fixed accidental mem gitlink in PR before finishing.
 Open: GTM click events; Bing (6th reminder); hourly price; luggage; direct-booking offer; meta descriptions >160 chars on 9 pages.
 Next: 7 Dec Mon audit + SERP check; later TCS title CTR test, hourly page.
+## 2026-12-07 (Mon, audit + SERP + fix)
+GSC (data to 4 Dec): 28 Nov-4 Dec 33 clicks, 2,809 impr (23-27 Nov 5 days: 6 / 779). Best pos 1.2 (brand "cowboy dorms"). 28d: TCS iON/IDZ/St Mary's Arcade cluster ~1,500 impr, 1-2 clicks, pos 5-11; sabarimala nearest airport 272 impr pos 11.3; "hostels near cochin international airport" 53 impr pos 22.5.
+Audit: no broken links, JSON-LD valid, 23 pages; meta titles/descriptions too long on 11 pages (fixed); redirect stubs have no description/H1 (intended).
+Did: PR #23 https://github.com/tourwithanand/cowboydorms/pull/23 shorter titles/descriptions, TCS title uses exact "(IDZ)" name. SERP search gave no useful results (US tool).
+Open: GTM click events; Bing (7th reminder); hourly price; luggage; direct-booking offer.
+Next: 8 Dec Tue new page: Kochi city/Ernakulam stay (queue 6) or Angamaly section.

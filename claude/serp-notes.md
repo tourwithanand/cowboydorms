@@ -9,3 +9,4 @@
 - "Cowboy Dorms Aluva reviews": dorms.com, trustindex.io, Hostelz.
 - "People also ask" not available with this tool.
 ## 2026-12-05 "kochi airport late night arrival where to stay" (US web search): Agoda, Booking.com airport page, Hotels.com/Expedia lists (0484 Aero Lounge, Flora Airport Hotel). No guide for late-night arrival -> gap our new post fills.
+## 2026-12-07 "TCS iON Digital Zone IDZ Aluva address" (US tool): only FSSAI/Kerala IT PDFs, no competing exam-centre page seen; unhelpful. Real India SERP needs Anand's check.

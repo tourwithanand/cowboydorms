@@ -1,0 +1,8 @@
+# Coverage matrix (term x place). Tick = title/H1/section/FAQ exists. Started 2026-12-07 from page titles.
+Terms: room, stay, dorm, dormitory, hostel, accommodation, budget room, budget stay, lodge
+- Cochin airport: dormitory x, hostel x, budget stay x, budget room x, stay x (one-night guide), room x, dorm x; accommodation ?, lodge ?
+- Kochi airport: dormitory x, hostel x, budget room x, budget stay x, hourly x
+- Nedumbassery: stay/room via home + late-night guide; lodge ?
+- Aluva: dormitory x, dorm x (station page, TCS page); hostel ?, budget room ?
+- Ernakulam / Kochi city: NOT covered (create 8 Dec)
+- Angamaly: only GSC impressions, no page (create)
