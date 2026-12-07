@@ -41,5 +41,5 @@
 - [ ] (6 Dec) GMB Sunday: nothing needed (Claude read Performance from Windsor)
 - [x] (6 Dec) Merge #22 (done); Request indexing for /blog/sabarimala-from-kochi-airport-guide.html
 - [ ] (7 Dec) Merge #23 (titles/descriptions), then Request indexing for TCS, home, dormitory, budget stay pages
-- [ ] (7 Dec) GMB Monday: post TCS iON night-before draft
+- [x] (7 Dec) GMB Monday: TCS iON post published
 - [ ] (7 Dec) Bing Webmaster Tools import (7th reminder)
