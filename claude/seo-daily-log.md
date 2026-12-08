@@ -64,3 +64,4 @@ Did: PR #24 https://github.com/tourwithanand/cowboydorms/pull/24 Aluva metro sta
 Reviews (Windsor, 12 Nov-8 Dec): all replied; newest 4 Dec. Windsor note: trial gives only last 30 days of history - save numbers here weekly.
 Open: GTM click events; Bing; hourly price; luggage; direct-booking offer; metro-to-dorm km; ID check at check-in.
 Next: 9 Dec Wed improve (station page / Aluva dormitory, or Sabarimala) + photos task. Kochi/Ernakulam page on 10 Dec.
+Later 8 Dec (Anand said "Continue"): Ernakulam/Kochi stay page PR opened (this was planned for 10 Dec; pick another item that day).

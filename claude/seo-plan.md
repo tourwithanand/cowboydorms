@@ -22,3 +22,4 @@ Daily: 1 GMB action + weekly rhythm (Mon audit, Tue/Thu/Sat new, Wed/Fri/Sun imp
 - [ ] WebP: root-level JPEGs still used as backgrounds
 - [x] 8 Dec Aluva metro station page (PR #24)
 - [ ] 10 Dec Kochi city / Ernakulam stay page
+- [x] 8 Dec Kochi city / Ernakulam page PR opened early (replaces 10 Dec item)
