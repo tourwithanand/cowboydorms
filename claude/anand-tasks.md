@@ -49,3 +49,4 @@
 - [x] (8 Dec) Merge #24 (done, live). Anand replied "Done" (taken as: indexing requests and today's tasks done, including /stay-near-aluva-metro-station/)
 - [ ] (8 Dec) Still open: km from Aluva metro station to dorm; photo ID check at check-in
 - [ ] (8 Dec) #25 live: Request indexing for /stay-in-ernakulam-kochi-near-airport.html
+- [x] (8 Dec) Anand requested indexing for /stay-in-ernakulam-kochi-near-airport.html (replied "Indexed")
