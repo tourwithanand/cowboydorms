@@ -48,3 +48,4 @@
 - [ ] (8 Dec) Merge #24; Request indexing for TCS, home, dormitory, budget stay (#23, live)
 - [x] (8 Dec) Merge #24 (done, live). Anand replied "Done" (taken as: indexing requests and today's tasks done, including /stay-near-aluva-metro-station/)
 - [ ] (8 Dec) Still open: km from Aluva metro station to dorm; photo ID check at check-in
+- [ ] (8 Dec) #25 live: Request indexing for /stay-in-ernakulam-kochi-near-airport.html

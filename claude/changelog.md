@@ -17,3 +17,4 @@
 - 2026-12-07: PR #23 merged, deploy OK. Experiment scoring from 2026-12-28. Index: TCS, home, dormitory, budget-stay pages.
 - 2026-12-08 PR #24: Dormitory near Aluva metro station page; links from home, dormitory, station pages; sitemap, llms.txt (not merged yet).
 - 2026-12-08 PR #24 merged on Anand's "Merge 24"; deploy succeeded, page live.
+- 2026-12-08 PR #25 merged on Anand's "Merge 25"; deploy succeeded: Ernakulam/Kochi stay page + small Aluva metro page fixes.
