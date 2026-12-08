@@ -6,3 +6,4 @@ Terms: room, stay, dorm, dormitory, hostel, accommodation, budget room, budget s
 - Aluva: dormitory x, dorm x (station page, TCS page); hostel ?, budget room ?
 - Ernakulam / Kochi city: NOT covered (create 8 Dec)
 - Angamaly: only GSC impressions, no page (create)
+- 2026-12-08 (PR #24): Aluva metro: dormitory x, hostel (meta keywords only), budget stay x (section). Kochi city/Ernakulam still open (plan 10 Dec).

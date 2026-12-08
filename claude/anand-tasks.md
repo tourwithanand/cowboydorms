@@ -43,3 +43,6 @@
 - [ ] (7 Dec) Merge #23 (titles/descriptions), then Request indexing for TCS, home, dormitory, budget stay pages
 - [x] (7 Dec) GMB Monday: TCS iON post published
 - [ ] (7 Dec) Bing Webmaster Tools import (7th reminder)
+- [ ] (8 Dec) GMB Tuesday: send review request to yesterday's guests (with review link)
+- [ ] (8 Dec) Answer: km from Aluva metro station to dorm; is original photo ID checked at check-in (PR #24 says carry it)
+- [ ] (8 Dec) Merge #24; Request indexing for TCS, home, dormitory, budget stay (#23, live)

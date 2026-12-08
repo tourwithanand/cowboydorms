@@ -58,3 +58,9 @@ Audit: no broken links, JSON-LD valid, 23 pages; meta titles/descriptions too lo
 Did: PR #23 https://github.com/tourwithanand/cowboydorms/pull/23 shorter titles/descriptions, TCS title uses exact "(IDZ)" name. SERP search gave no useful results (US tool).
 Open: GTM click events; Bing (7th reminder); hourly price; luggage; direct-booking offer.
 Next: 8 Dec Tue new page: Kochi city/Ernakulam stay (queue 6) or Angamaly section.
+## 2026-12-08 (Tue, new content + review day)
+GSC 29 Nov-5 Dec vs 22-28 Nov: 35 clicks (+24), 3,111 impr (+1,600). Best (15+ impr) "dormitory near me" 2.3. Aluva dormitory cluster pos 6.5-11; sabarimala nearest airport 377 impr pos 11.2 (28d).
+Did: PR #24 https://github.com/tourwithanand/cowboydorms/pull/24 Aluva metro station page (chosen over Kochi/Ernakulam: real demand, queue item 2). Nothing due for scoring (first 19 Dec).
+Reviews (Windsor, 12 Nov-8 Dec): all replied; newest 4 Dec. Windsor note: trial gives only last 30 days of history - save numbers here weekly.
+Open: GTM click events; Bing; hourly price; luggage; direct-booking offer; metro-to-dorm km; ID check at check-in.
+Next: 9 Dec Wed improve (station page / Aluva dormitory, or Sabarimala) + photos task. Kochi/Ernakulam page on 10 Dec.

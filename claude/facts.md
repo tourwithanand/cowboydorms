@@ -25,3 +25,4 @@
 - (30 Nov 2026, Anand) Parking: tempo travellers CAN park; buses CANNOT (cars and bikes yes; no trucks).
 - (30 Nov 2026, Anand) Distance from TCS iON IDZ Aluva: 6 km. From Aluva: 7 km (asked about Aluva station). Travel times not confirmed.
 - (2026-12-05, Anand) Parking for cars and bikes is FREE.
+- (record) Google review link: https://search.google.com/local/writereview?placeid=ChIJgWo5uxYJCDsRJ1I77Jbptl8 (from GBP via Windsor, 8 Dec).

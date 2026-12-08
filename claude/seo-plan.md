@@ -20,3 +20,5 @@ Daily: 1 GMB action + weekly rhythm (Mon audit, Tue/Thu/Sat new, Wed/Fri/Sun imp
 - [ ] Malayalam page (after Anand approves wording)
 - [ ] blog: Kochi airport to Munnar / Alleppey / Fort Kochi
 - [ ] WebP: root-level JPEGs still used as backgrounds
+- [x] 8 Dec Aluva metro station page (PR #24)
+- [ ] 10 Dec Kochi city / Ernakulam stay page
