@@ -65,3 +65,7 @@ Reviews (Windsor, 12 Nov-8 Dec): all replied; newest 4 Dec. Windsor note: trial 
 Open: GTM click events; Bing; hourly price; luggage; direct-booking offer; metro-to-dorm km; ID check at check-in.
 Next: 9 Dec Wed improve (station page / Aluva dormitory, or Sabarimala) + photos task. Kochi/Ernakulam page on 10 Dec.
 Later 8 Dec (Anand said "Continue"): Ernakulam/Kochi stay page PR opened (this was planned for 10 Dec; pick another item that day).
+## 2026-12-09 (Wed, improve + photos)
+GSC 30 Nov-6 Dec vs 23-29 Nov: 37 clicks (+29), 3,620 impr (+2,148). Best (15+ impr) 2.9 (IDZ Aluva full-address query). Sabarimala page 1,461 impr/6 clicks/9.1; TCS page 722/9/5.6; station page 264/2/8.4.
+Did: PR #26 https://github.com/tourwithanand/cowboydorms/pull/26 Aluva station page. No open PRs at start (#24, #25 live and indexing requested). Nothing due for scoring (first 19 Dec).
+Next: 10 Dec Angamaly.

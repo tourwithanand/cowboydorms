@@ -50,3 +50,6 @@
 - [ ] (8 Dec) Still open: km from Aluva metro station to dorm; photo ID check at check-in
 - [ ] (8 Dec) #25 live: Request indexing for /stay-in-ernakulam-kochi-near-airport.html
 - [x] (8 Dec) Anand requested indexing for /stay-in-ernakulam-kochi-near-airport.html (replied "Indexed")
+- [ ] (9 Dec) GMB Wednesday: take and upload 4 photos (front from road, kitchen, locker, games corner)
+- [ ] (9 Dec) Answer: km from Aluva metro station; photo ID checked at check-in?
+- [ ] (9 Dec) Merge #26, then Request indexing for /hostel-near-aluva-railway-station/

@@ -18,3 +18,4 @@
 - 2026-12-08 PR #24: Dormitory near Aluva metro station page; links from home, dormitory, station pages; sitemap, llms.txt (not merged yet).
 - 2026-12-08 PR #24 merged on Anand's "Merge 24"; deploy succeeded, page live.
 - 2026-12-08 PR #25 merged on Anand's "Merge 25"; deploy succeeded: Ernakulam/Kochi stay page + small Aluva metro page fixes.
+- 2026-12-09 PR #26: Aluva station page: new title/description, quick answer, 4 FAQs, trip links, llms.txt (not merged yet).
