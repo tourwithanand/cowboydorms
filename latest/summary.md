@@ -1,15 +1,15 @@
 # Search Console summary (sc-domain:cowboydorms.com)
 
-This week: 2026-11-29 to 2026-12-05 · last week: 2026-11-22 to 2026-11-28
+This week: 2026-11-30 to 2026-12-06 · last week: 2026-11-23 to 2026-11-29
 
 ## Segment totals (all queries, this week / last week)
 
 | Segment | Impressions | Clicks |
 |---|---|---|
-| Stay near Cochin airport | 715 / 1 | 1 / 0 |
-| Hostel / dormitory | 321 / 161 | 4 / 1 |
+| Stay near Cochin airport | 999 / 1 | 1 / 0 |
+| Hostel / dormitory | 341 / 174 | 5 / 1 |
 | Short / hourly stay | 18 / 1 | 0 / 0 |
-| Nearby places | 520 / 630 | 2 / 0 |
+| Nearby places | 479 / 595 | 3 / 0 |
 
 ## Stay near Cochin airport
 
@@ -29,8 +29,8 @@ This week: 2026-11-29 to 2026-12-05 · last week: 2026-11-22 to 2026-11-28
 | Keyword | Position (this / last) | Impressions (this / last) | Clicks (this / last) |
 |---|---|---|---|
 | hostel near cochin airport | - / - | - / - | - / - |
-| hostel near kochi airport | 1 / 3.8 | 1 / 5 | 0 / 0 |
-| dormitory near cochin airport | 3.3 / 5.8 | 3 / 5 | 0 / 0 |
+| hostel near kochi airport | 1 / 3.8 | 2 / 5 | 0 / 0 |
+| dormitory near cochin airport | 3 / 5.6 | 2 / 5 | 0 / 0 |
 | ac dormitory near cochin airport | - / - | - / - | - / - |
 | dorm near kochi airport | - / - | - / - | - / - |
 | backpackers hostel kochi | - / - | - / - | - / - |
@@ -61,23 +61,23 @@ This week: 2026-11-29 to 2026-12-05 · last week: 2026-11-22 to 2026-11-28
 
 ## Quick wins (position 8–20, last 7 days)
 
-- sabarimala nearest airport: position 11.2, 377 impressions
-- sabarimala near airport: position 9.3, 125 impressions
-- tcs ion aluva: position 8.7, 57 impressions
-- aluva dormitory rooms: position 9.8, 29 impressions
-- aluva dormitory: position 8.3, 28 impressions
-- dormitory near aluva railway station: position 10.9, 22 impressions
-- cochin airport to sabarimala distance: position 10.9, 21 impressions
-- which airport is near to sabarimala: position 8.7, 18 impressions
+- sabarimala nearest airport: position 10.8, 473 impressions
+- sabarimala near airport: position 9.6, 165 impressions
+- nearest airport to sabarimala: position 10.3, 58 impressions
+- aluva dormitory: position 8.2, 27 impressions
+- cochin airport to sabarimala distance: position 10.9, 25 impressions
+- hostels near cochin international airport: position 17.3, 23 impressions
+- which airport is near to sabarimala: position 8.6, 22 impressions
+- airport near to sabarimala: position 10.1, 16 impressions
+- sabarimala nearby airport: position 9.4, 14 impressions
 - cochin to sabarimala: position 10.1, 13 impressions
-- hotel near aluva railway station: position 19.2, 11 impressions
-- pamba near airport: position 8.2, 10 impressions
-- aluva metro station dormitory: position 9.4, 9 impressions
-- aluva railway station dormitory room price: position 8.3, 9 impressions
-- airport near to sabarimala: position 10.2, 8 impressions
-- how to go sabarimala by flight: position 9.6, 8 impressions
+- hotel near aluva railway station: position 19.2, 12 impressions
+- pamba near airport: position 8.2, 12 impressions
+- aluva metro station dormitory: position 17.2, 11 impressions
+- sabarimala airport nearest: position 10.3, 11 impressions
+- aluva railway station dormitory room price: position 8.4, 10 impressions
 
-Totals last 7 days: 8 clicks, 1726 impressions.
+Totals last 7 days: 10 clicks, 1989 impressions.
 
 ## Website enquiries (Google Analytics, same weeks)
 
