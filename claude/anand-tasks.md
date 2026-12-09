@@ -53,4 +53,4 @@
 - [ ] (9 Dec) GMB Wednesday: take and upload 4 photos (front from road, kitchen, locker, games corner)
 - [ ] (9 Dec) Answer: km from Aluva metro station; photo ID checked at check-in?
 - [x] (9 Dec) Merge #26 (done, live)
-- [ ] (9 Dec) Request indexing for /hostel-near-aluva-railway-station/
+- [x] (9 Dec) Anand requested indexing for /hostel-near-aluva-railway-station/ (replied "Done indexed")
