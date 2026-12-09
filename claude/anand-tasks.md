@@ -54,4 +54,4 @@
 - [ ] (9 Dec) Answer: km from Aluva metro station; photo ID checked at check-in?
 - [x] (9 Dec) Merge #26 (done, live)
 - [x] (9 Dec) Anand requested indexing for /hostel-near-aluva-railway-station/ (replied "Done indexed")
-- [ ] (9 Dec) Anand asked to rank "accommodation / rooms near Cochin airport": PR #27 open; after merge Request indexing for /budget-room-near-cochin-airport.html
+- [ ] (9 Dec) Anand asked to rank "accommodation / rooms near Cochin airport": PR #27 merged and live 9 Dec; Request indexing for /budget-room-near-cochin-airport.html
