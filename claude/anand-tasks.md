@@ -55,3 +55,4 @@
 - [x] (9 Dec) Merge #26 (done, live)
 - [x] (9 Dec) Anand requested indexing for /hostel-near-aluva-railway-station/ (replied "Done indexed")
 - [ ] (9 Dec) Anand asked to rank "accommodation / rooms near Cochin airport": PR #27 merged and live 9 Dec; Request indexing for /budget-room-near-cochin-airport.html
+- [ ] (10 Dec) Merge #28; request indexing for /budget-room-near-cochin-airport.html; GMB Thursday holiday post; review requests

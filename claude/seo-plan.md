@@ -25,3 +25,4 @@ Daily: 1 GMB action + weekly rhythm (Mon audit, Tue/Thu/Sat new, Wed/Fri/Sun imp
 - [x] 8 Dec Kochi city / Ernakulam page PR opened early (replaces 10 Dec item)
 - [x] 9 Dec improve Aluva station page (PR #26)
 - [ ] Next new content (Thu 10 Dec): Angamaly stay page/section (GBP-tagged URL already shows for angamaly dormitory searches)
+- [x] 10 Dec Angamaly stay page (PR #28)

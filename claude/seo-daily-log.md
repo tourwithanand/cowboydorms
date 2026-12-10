@@ -69,3 +69,9 @@ Later 8 Dec (Anand said "Continue"): Ernakulam/Kochi stay page PR opened (this w
 GSC 30 Nov-6 Dec vs 23-29 Nov: 37 clicks (+29), 3,620 impr (+2,148). Best (15+ impr) 2.9 (IDZ Aluva full-address query). Sabarimala page 1,461 impr/6 clicks/9.1; TCS page 722/9/5.6; station page 264/2/8.4.
 Did: PR #26 https://github.com/tourwithanand/cowboydorms/pull/26 Aluva station page. No open PRs at start (#24, #25 live and indexing requested). Nothing due for scoring (first 19 Dec).
 Next: 10 Dec Angamaly.
+## 2026-12-10 (Thu, new content)
+GSC 1-7 Dec vs 24-30 Nov (Windsor): 47 clicks (+37), 4,299 impr (+2,740). Best (15+ impr) 2.9 (IDZ Aluva full-address query).
+28d: TCS page 3,248 impr/22 clicks/8.4; Sabarimala page 2,141/12/8.9; "sabarimala nearest airport" 560/0/10.6 (improve Fri 11 Dec); "hostels near cochin international airport" 68/0/23.
+Did: PR #28 /stay-near-angamaly/ https://github.com/tourwithanand/cowboydorms/pull/28 (subscribed). No open PRs at start. Nothing due for scoring (first 19 Dec).
+Note: the preloaded clone had a stale origin/main - always `git fetch origin main` before branching.
+Open: GTM click events; hourly price; luggage; direct-booking offer; metro-to-dorm km; ID check at check-in.
