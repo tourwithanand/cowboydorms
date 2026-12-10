@@ -20,4 +20,4 @@
 - 2026-12-08 PR #25 merged on Anand's "Merge 25"; deploy succeeded: Ernakulam/Kochi stay page + small Aluva metro page fixes.
 - 2026-12-09 PR #26: Aluva station page: new title/description, quick answer, 4 FAQs, trip links, llms.txt (merged 9 Dec on Anand's "Merge 26"; deploy OK).
 - 2026-12-09 PR #27 merged on Anand's "Merge 27"; deploy OK: rooms & accommodation near Cochin Airport on budget room page + footer links.
-- 2026-12-10 PR #28: stay near Angamaly page + footer links, sitemap, llms.txt (not merged yet).
+- 2026-12-10 PR #28: stay near Angamaly page + footer links, sitemap, llms.txt (merged 10 Dec on Anand's "Merge 28"; deploy OK).
