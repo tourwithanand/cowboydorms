@@ -60,3 +60,4 @@
 - [ ] (11 Dec) GMB Friday: add profile description (still empty on Google)
 - [ ] (11 Dec) Answer: hourly price, minimum hours, fresh-up price; bike rental price and rules
 - [ ] (11 Dec) Merge #29, then Request indexing for /hourly-stay-near-cochin-airport.html
+- [x] (11 Dec) GTM click events working: GA4 last 7d whatsapp_click 76, call_click 20
