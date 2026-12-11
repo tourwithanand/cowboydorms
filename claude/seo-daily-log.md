@@ -75,3 +75,8 @@ GSC 1-7 Dec vs 24-30 Nov (Windsor): 47 clicks (+37), 4,299 impr (+2,740). Best (
 Did: PR #28 /stay-near-angamaly/ https://github.com/tourwithanand/cowboydorms/pull/28 (subscribed). No open PRs at start. Nothing due for scoring (first 19 Dec).
 Note: the preloaded clone had a stale origin/main - always `git fetch origin main` before branching.
 Open: GTM click events; hourly price; luggage; direct-booking offer; metro-to-dorm km; ID check at check-in.
+## 2026-12-11 (Fri, improve + GBP profile check)
+GSC 2-8 Dec vs 25 Nov-1 Dec: 54 clicks (+33), 5,298 impr (+3,469). Best (15+ impr) 2.8 "ion digital zone st marys arcade aluva". 28d: "sabarimala nearest airport" 658/0/10.4; "tcs ion digital zone (idz), aluva" 525/0/10.2.
+Did: PR #29 https://github.com/tourwithanand/cowboydorms/pull/29 hourly page (chosen over Sabarimala: PR #22 only 2 days of data, don't confound; score 27 Dec). No open PRs at start. Nothing due for scoring (first 19 Dec).
+GBP via Windsor: hours 24h OK; description EMPTY, no services, no extra categories. Reviews 9-11 Dec all replied.
+Next: Sat 12 Dec new content: bike rental page (ask price/rules) or Chalakudy/Athirapally. Mon audit: duplicate doctype on about-us + dormitory pages; photos.html has no doctype.
