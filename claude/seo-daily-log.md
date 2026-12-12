@@ -80,3 +80,8 @@ GSC 2-8 Dec vs 25 Nov-1 Dec: 54 clicks (+33), 5,298 impr (+3,469). Best (15+ imp
 Did: PR #29 https://github.com/tourwithanand/cowboydorms/pull/29 hourly page (chosen over Sabarimala: PR #22 only 2 days of data, don't confound; score 27 Dec). No open PRs at start. Nothing due for scoring (first 19 Dec).
 GBP via Windsor: hours 24h OK; description EMPTY, no services, no extra categories. Reviews 9-11 Dec all replied.
 Next: Sat 12 Dec new content: bike rental page (ask price/rules) or Chalakudy/Athirapally. Mon audit: duplicate doctype on about-us + dormitory pages; photos.html has no doctype.
+## 2026-12-12 (Sat, new content)
+GSC (Windsor, data only to 9 Dec): 3-9 Dec 55 clicks, 5,845 impr (2-8 Dec report: 54 / 5,298). 28d: 32 clicks, 6,270 impr. "sabarimala nearest airport" 712 impr/0/10.1; "tcs ion digital zone (idz), aluva" 537/0/10.0; "hostels near cochin international airport" 77/0/20.3; no demand yet for bike rental, Chalakudy, Guruvayur (1 impr each) - those wait.
+Did: PR #30 https://github.com/tourwithanand/cowboydorms/pull/30 /hostels-near-cochin-international-airport.html (queue item 4; exact phrase was on no page). Footer links on home/dormitory/budget pages, sitemap, llms.txt. Last deploy (e9abd20, #29) success. No open PRs at start. Nothing due for scoring (first 19 Dec).
+Open: hourly price; luggage; direct-booking offer; metro-to-dorm km; ID check; bike rental price/rules (needed before a bike rental page); Bing.
+Next: Sun 13 Dec improve (Sabarimala or TCS CTR) + weekly GBP review; Mon audit (duplicate doctype on about-us + dormitory, photos.html no doctype).

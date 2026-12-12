@@ -12,3 +12,4 @@ Terms: room, stay, dorm, dormitory, hostel, accommodation, budget room, budget s
 - 2026-12-09 (PR #27, live 9 Dec): Cochin airport: accommodation x, rooms x (title, H1, FAQ). Anand's priority keywords - check weekly.
 - 2026-12-10 (PR #28, live 10 Dec): Angamaly: dormitory x, budget stay x, hostel/lodge/budget room x (section, FAQ). Still open: Aluva budget room / hostel / lodge; Chalakudy, Athirapally, Perumbavoor, Guruvayur, Fort Kochi, Ernakulam station, bike rental page.
 - 2026-12-11 (PR #29, live 11 Dec): Kochi/Cochin airport: hourly, fresh up, rooms, short stay x (title, H1, quick answer, FAQ).
+- 2026-12-12 (PR #30, not merged): Cochin International Airport: hostels x (title, H1, FAQ), hostel near CIAL x, dorm/budget stay x. Still open: Aluva budget room / hostel / lodge; Chalakudy, Athirapally, Perumbavoor, Guruvayur, Fort Kochi, Ernakulam station, bike rental page (needs Anand's price/rules).

@@ -62,3 +62,6 @@
 - [x] (11 Dec) Merge #29 (done, live)
 - [ ] (11 Dec) Request indexing for /hourly-stay-near-cochin-airport.html
 - [x] (11 Dec) GTM click events working: GA4 last 7d whatsapp_click 76, call_click 20
+- [ ] (12 Dec) GMB Saturday: group / whole property booking Q&A post (draft sent)
+- [ ] (12 Dec) Merge #30; then Request indexing for /hostels-near-cochin-international-airport.html; hourly page indexing (from 11 Dec) still open
+- [ ] (12 Dec) Answer for a bike rental page: price per day, deposit, licence/ID rules, helmet
