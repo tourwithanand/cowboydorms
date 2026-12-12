@@ -65,3 +65,4 @@
 - [ ] (12 Dec) GMB Saturday: group / whole property booking Q&A post (draft sent)
 - [ ] (12 Dec) Merge #30; then Request indexing for /hostels-near-cochin-international-airport.html; hourly page indexing (from 11 Dec) still open
 - [ ] (12 Dec) Answer for a bike rental page: price per day, deposit, licence/ID rules, helmet
+- (12 Dec) #30 MERGED 12 Dec, deploy OK (0e70501): Request indexing for /hostels-near-cochin-international-airport.html
