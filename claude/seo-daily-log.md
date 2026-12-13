@@ -91,3 +91,4 @@ Did: PR #31 https://github.com/tourwithanand/cowboydorms/pull/31 Sabarimala page
 GBP 3-9 Dec: impr 1,374, calls 17, web 2, directions 43 (saved to gbp-monthly.md).
 Next: Mon 14 Dec audit (duplicate doctype about-us + dormitory, photos.html no doctype) + SERP check; Tue new page (needs bike rental facts or Chalakudy/Athirapally).
 Later 13 Dec (Anand): #31 MERGED, deploy OK (9cd68ad). Anand sent Hanjo guest photos + voice note: PR #32 https://github.com/tourwithanand/cowboydorms/pull/32 guest story blog. GBP post drafted, not published. Open: Hanjo consent for name/photos.
+Later 13 Dec: PR #33 https://github.com/tourwithanand/cowboydorms/pull/33 arrival video added to Hanjo story (13 MB -> 4 MB).
