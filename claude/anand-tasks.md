@@ -72,3 +72,4 @@
 - [ ] (13 Dec) Still open: hourly price, bike rental price/rules, metro-to-dorm km, photo ID check
 - (13 Dec) #31 MERGED 13 Dec, deploy OK (9cd68ad): Request indexing for /blog/sabarimala-from-kochi-airport-guide.html
 - [ ] (13 Dec) PR #32 Hanjo story: confirm Hanjo agreed to name and photos; reply "merge 32" and "post" for GBP
+- [x] (13 Dec) #32 MERGED 13 Dec, deploy OK (12bd2ce): Request indexing for /blog/hanjo-german-solo-traveller-cochin-airport-pickup-kerala.html
