@@ -70,3 +70,4 @@
 - [ ] (13 Dec) Sunday GBP: check Settings > Usage in Claude (limit over 80%?)
 - [ ] (13 Dec) Request indexing for /hostels-near-cochin-international-airport.html and /hourly-stay-near-cochin-airport.html if not done
 - [ ] (13 Dec) Still open: hourly price, bike rental price/rules, metro-to-dorm km, photo ID check
+- (13 Dec) #31 MERGED 13 Dec, deploy OK (9cd68ad): Request indexing for /blog/sabarimala-from-kochi-airport-guide.html
