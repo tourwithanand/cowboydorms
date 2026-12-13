@@ -74,3 +74,4 @@
 - [ ] (13 Dec) PR #32 Hanjo story: confirm Hanjo agreed to name and photos; reply "merge 32" and "post" for GBP
 - [x] (13 Dec) #32 MERGED 13 Dec, deploy OK (12bd2ce): Request indexing for /blog/hanjo-german-solo-traveller-cochin-airport-pickup-kerala.html
 - [ ] (13 Dec) PR #33 Hanjo arrival video (4 MB): reply 'merge 33'
+- [x] (13 Dec) #33 MERGED, video live on Hanjo story (reindex that URL if wanted)
