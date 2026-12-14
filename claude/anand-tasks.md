@@ -79,3 +79,4 @@
 - [ ] (14 Dec) GMB Monday: Angamaly post draft (sent)
 - [ ] (14 Dec) Still open: hourly price, bike rental price/rules, metro-to-dorm km, photo ID check, Bing Webmaster (reminder)
 - (14 Dec) #34 MERGED 14 Dec, deploy OK (b86ce07): no URL to index (invisible HTML fix)
+- [x] (14 Dec) Anand: 'All indexed' (dormitory-near-cochin-airport, about-us, hostels-near-cochin-international-airport, hourly-stay pages)
