@@ -75,3 +75,6 @@
 - [x] (13 Dec) #32 MERGED 13 Dec, deploy OK (12bd2ce): Request indexing for /blog/hanjo-german-solo-traveller-cochin-airport-pickup-kerala.html
 - [ ] (13 Dec) PR #33 Hanjo arrival video (4 MB): reply 'merge 33'
 - [x] (13 Dec) #33 MERGED, video live on Hanjo story (reindex that URL if wanted)
+- [ ] (14 Dec) Merge #34 (small HTML fix, no URL to index)
+- [ ] (14 Dec) GMB Monday: Angamaly post draft (sent)
+- [ ] (14 Dec) Still open: hourly price, bike rental price/rules, metro-to-dorm km, photo ID check, Bing Webmaster (reminder)

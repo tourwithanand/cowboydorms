@@ -92,3 +92,8 @@ GBP 3-9 Dec: impr 1,374, calls 17, web 2, directions 43 (saved to gbp-monthly.md
 Next: Mon 14 Dec audit (duplicate doctype about-us + dormitory, photos.html no doctype) + SERP check; Tue new page (needs bike rental facts or Chalakudy/Athirapally).
 Later 13 Dec (Anand): #31 MERGED, deploy OK (9cd68ad). Anand sent Hanjo guest photos + voice note: PR #32 https://github.com/tourwithanand/cowboydorms/pull/32 guest story blog. GBP post drafted, not published. Open: Hanjo consent for name/photos.
 Later 13 Dec: PR #33 https://github.com/tourwithanand/cowboydorms/pull/33 arrival video added to Hanjo story (13 MB -> 4 MB).
+## 2026-12-14 (Mon, technical audit)
+GSC (Windsor, data to 11 Dec): 5-11 Dec 60 clicks, 6,534 impr, daily pos 6.4-8.0 (28 Nov-4 Dec was 33 / 2,809). 28d: "sabarimala nearest airport" 787 impr/0/10.1; "tcs ion digital zone (idz), aluva" 573/1/9.6; "hostels near cochin international airport" 80/0/21.4 (page #30 still new); "ion digital zone idz aluva" 312/1/6.0; "tcs ion aluva" 287/0/8.9; Aluva dormitory cluster pos 6.4-8.1, 0-2 clicks.
+Audit: 24 pages checked, titles/descriptions/H1/alt/sitemap OK. Only issue: duplicate doctype+html+head on about-us and dormitory-near-cochin-airport (fixed). photos.html has a doctype (earlier note was wrong). 404.html has no description (intended).
+Did: PR #34 https://github.com/tourwithanand/cowboydorms/pull/34 duplicate doctype fix (subscribed). No open PRs at start. Nothing due for scoring (first 19 Dec). SERP web search not useful (US-only tool), not repeated.
+Next: Tue 15 Dec new page (needs bike rental facts, else Chalakudy/Athirapally or Kalady); review work.
