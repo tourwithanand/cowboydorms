@@ -97,3 +97,4 @@ GSC (Windsor, data to 11 Dec): 5-11 Dec 60 clicks, 6,534 impr, daily pos 6.4-8.0
 Audit: 24 pages checked, titles/descriptions/H1/alt/sitemap OK. Only issue: duplicate doctype+html+head on about-us and dormitory-near-cochin-airport (fixed). photos.html has a doctype (earlier note was wrong). 404.html has no description (intended).
 Did: PR #34 https://github.com/tourwithanand/cowboydorms/pull/34 duplicate doctype fix (subscribed). No open PRs at start. Nothing due for scoring (first 19 Dec). SERP web search not useful (US-only tool), not repeated.
 Next: Tue 15 Dec new page (needs bike rental facts, else Chalakudy/Athirapally or Kalady); review work.
+Later 14 Dec: #34 MERGED, deploy OK (b86ce07).

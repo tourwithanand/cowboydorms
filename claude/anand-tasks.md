@@ -78,3 +78,4 @@
 - [ ] (14 Dec) Merge #34 (small HTML fix, no URL to index)
 - [ ] (14 Dec) GMB Monday: Angamaly post draft (sent)
 - [ ] (14 Dec) Still open: hourly price, bike rental price/rules, metro-to-dorm km, photo ID check, Bing Webmaster (reminder)
+- (14 Dec) #34 MERGED 14 Dec, deploy OK (b86ce07): no URL to index (invisible HTML fix)
