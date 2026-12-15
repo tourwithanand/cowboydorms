@@ -84,3 +84,4 @@
 - [ ] (15 Dec) GMB Tuesday: send review request WhatsApp to yesterday's guests (draft sent); paste any new reviews for replies
 - [ ] (15 Dec) Still open: bike rental price/rules, hourly price, metro-to-dorm km, photo ID check, Bing Webmaster
 - (15 Dec) #35 MERGED 15 Dec on Anand's 'merge 35' (squash, a63f4d2): Request indexing for /blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html
+- (15 Dec) #35 MERGED, deploy OK (a63f4d2): Request indexing for https://cowboydorms.com/blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html
