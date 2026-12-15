@@ -6,3 +6,8 @@ Not published anywhere. Do not use on the site, GBP or Instagram until Anand tel
 
 ## Second batch (same day)
 8 more photos (banana chip shop, snack stop with chai, group at a snack stall) and 3 more videos. Total now 20 photos and 11 videos. Anand's message ended with "And given both p..." (cut off) - to be clarified.
+
+## Guest details (from Anand, 15 Dec)
+- The older guest in the blue shirt (chai photos, rooftop cafe, banana-leaf meal, laundry rack) is Mr. Blake, 62 years old.
+- photo-21-1000267378.jpg: Mr. Blake with chai at the rooftop cafe.
+- Still unpublished. Story and consent from Blake and the other guests pending.
