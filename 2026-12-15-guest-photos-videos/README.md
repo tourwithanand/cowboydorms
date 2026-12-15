@@ -1,0 +1,5 @@
+# Guest photos and videos, saved 15 Dec 2026
+Sent by Anand in the scheduled-run chat. Story still to come from Anand ("I will tell you the story later"), so no names, captions or dates are confirmed yet.
+Photos: 12 (night view of Cochin Airport lights from a wall, chai and meals at a rooftop cafe, bench chat, laundry rack on the Cowboy Dorms roof, group lunch with banana-leaf meal, car ride, old white tiled-roof building by a pond, group photo on a street).
+Videos: 8 mp4 files.
+Not published anywhere. Do not use on the site, GBP or Instagram until Anand tells the story and confirms the guests agree (name and photos).
