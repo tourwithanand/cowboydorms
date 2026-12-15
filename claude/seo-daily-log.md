@@ -98,3 +98,7 @@ Audit: 24 pages checked, titles/descriptions/H1/alt/sitemap OK. Only issue: dupl
 Did: PR #34 https://github.com/tourwithanand/cowboydorms/pull/34 duplicate doctype fix (subscribed). No open PRs at start. Nothing due for scoring (first 19 Dec). SERP web search not useful (US-only tool), not repeated.
 Next: Tue 15 Dec new page (needs bike rental facts, else Chalakudy/Athirapally or Kalady); review work.
 Later 14 Dec: #34 MERGED, deploy OK (b86ce07).
+## 2026-12-15 (Tue, new content + GBP review work)
+GSC (Windsor): last 7d 50 clicks, 4,933 impr, pos 6.8 vs 1-7 Dec 47 / 4,299 / 7.7. 28d: "sabarimala nearest airport" 825/0/10.1; "tcs ion digital zone (idz), aluva" 569/1/9.3; "hostels near cochin international airport" 100/0/18.8; "dormitory near kochi airport" 101/3/7.8; "dormitory aluva" 90/2/6.1; "aluva dormitory rooms" 86/0/7.0; "ion digital zone ernakulam" 153/0/7.0.
+Did: PR #35 https://github.com/tourwithanand/cowboydorms/pull/35 new guide /blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html (queue item 6 destinations; no distances/prices invented; bike rental price still unknown). Linked from blog index, sitemap, llms.txt, Ale story, one-night guide. Last deploy b86ce07 success. No open PRs at start. Nothing due for scoring (first 19 Dec).
+Next: Wed 16 Dec improve (TCS CTR or Aluva dormitory cluster); Fri/Sat: Chalakudy/Athirapally only if demand; bike rental page needs Anand's price/rules.

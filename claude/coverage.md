@@ -14,3 +14,4 @@ Terms: room, stay, dorm, dormitory, hostel, accommodation, budget room, budget s
 - 2026-12-11 (PR #29, live 11 Dec): Kochi/Cochin airport: hourly, fresh up, rooms, short stay x (title, H1, quick answer, FAQ).
 - 2026-12-12 (PR #30, not merged): Cochin International Airport: hostels x (title, H1, FAQ), hostel near CIAL x, dorm/budget stay x. Still open: Aluva budget room / hostel / lodge; Chalakudy, Athirapally, Perumbavoor, Guruvayur, Fort Kochi, Ernakulam station, bike rental page (needs Anand's price/rules).
 - 2026-12-13 (PR #31): Sabarimala/Pamba nearest airport variants x (H1, quick answers, FAQ). Cochin airport "by flight" intent covered.
+- 2026-12-15 (PR #35, not merged): Kochi/Cochin airport: "stay before Munnar / Alleppey / Thekkady", bike rental mention, budget stay x (title, FAQ). Activity page now links to stay pages and back.

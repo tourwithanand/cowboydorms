@@ -80,3 +80,6 @@
 - [ ] (14 Dec) Still open: hourly price, bike rental price/rules, metro-to-dorm km, photo ID check, Bing Webmaster (reminder)
 - (14 Dec) #34 MERGED 14 Dec, deploy OK (b86ce07): no URL to index (invisible HTML fix)
 - [x] (14 Dec) Anand: 'All indexed' (dormitory-near-cochin-airport, about-us, hostels-near-cochin-international-airport, hourly-stay pages)
+- [ ] (15 Dec) Merge #35 (Kerala trip guide); then Request indexing for /blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html
+- [ ] (15 Dec) GMB Tuesday: send review request WhatsApp to yesterday's guests (draft sent); paste any new reviews for replies
+- [ ] (15 Dec) Still open: bike rental price/rules, hourly price, metro-to-dorm km, photo ID check, Bing Webmaster
