@@ -86,3 +86,4 @@
 - (15 Dec) #35 MERGED 15 Dec on Anand's 'merge 35' (squash, a63f4d2): Request indexing for /blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html
 - (15 Dec) #35 MERGED, deploy OK (a63f4d2): Request indexing for https://cowboydorms.com/blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html
 - [x] (15 Dec) Anand: 'indexed done' for /blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html
+- [x] (15 Dec) Anand: 'Indexed done' for /blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html
