@@ -87,3 +87,4 @@
 - (15 Dec) #35 MERGED, deploy OK (a63f4d2): Request indexing for https://cowboydorms.com/blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html
 - [x] (15 Dec) Anand: 'indexed done' for /blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html
 - [x] (15 Dec) Anand: 'Indexed done' for /blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html
+- [ ] (15 Dec) Guest photos (12) + videos (8) saved on branch guest-media, folder 2026-12-15-guest-photos-videos. Waiting for Anand's story + guest consent before any use.
