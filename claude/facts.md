@@ -30,3 +30,4 @@
 - (15 Dec, Anand) Guest in the 15 Dec photos/videos: Mr. Blake, 62. Media saved on branch guest-media (cowboydorms + tourwithanand-com). Unpublished; story and guest consent pending.
 - (16 Dec, Anand in chat) Many foreigners search only "Cochin" or "Kochi" as the place: target "backpackers hostel Cochin / Kochi" (site and GBP). Be honest that the property is near the airport, not in Fort Kochi.
 - (16 Dec, Anand in chat) Many travellers head to Fort Kochi, Munnar, Alleppey and Thekkady: the site should show up for those searches.
+- (16 Dec, Anand in chat) Destination pages must link the matching Tour With Anand taxi pages from Kochi Airport (and tempo), and show other transport too: rented bike, buses, public services. ('Mumbai' in the message read as Munnar.)
