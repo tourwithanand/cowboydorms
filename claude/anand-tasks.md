@@ -95,3 +95,4 @@
 - [ ] (16 Dec) Request indexing for /blog/blake-canadian-cyclist-mumbai-to-kerala-cowboy-dorms-part-1.html
 - [x] (16 Dec) #37 merged, deploy OK (54e2e5f)
 - [ ] (16 Dec) Request indexing for /backpackers-hostel-kochi-cochin.html
+- [ ] (16 Dec) Merge #38; then Request indexing for the 4 destination guides
