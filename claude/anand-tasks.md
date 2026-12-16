@@ -97,4 +97,5 @@
 - [ ] (16 Dec) Request indexing for /backpackers-hostel-kochi-cochin.html
 - [x] (16 Dec) #38 merged, deploy OK (894dcce)
 - [ ] (16 Dec) Request indexing for the 4 destination guides
-- [ ] (16 Dec) Merge #39 (taxi/bus/bike options on 4 destination guides); no new URLs, the 4 guides only need indexing once after it
+- [x] (16 Dec) #39 merged
+- [ ] (16 Dec) Request indexing for the 4 destination guides (after #39)
