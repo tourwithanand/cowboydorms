@@ -88,7 +88,8 @@
 - [x] (15 Dec) Anand: 'indexed done' for /blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html
 - [x] (15 Dec) Anand: 'Indexed done' for /blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html
 - [ ] (15 Dec) Guest photos (12) + videos (8) saved on branch guest-media, folder 2026-12-15-guest-photos-videos. Waiting for Anand's story + guest consent before any use.
-- [ ] (16 Dec) Merge #36; then Request indexing for /hostels-near-cochin-international-airport.html
+- [x] (16 Dec) #36 merged on Anand's 'Merge 36', deploy OK (a8e66d7)
+- [ ] (16 Dec) Request indexing for /hostels-near-cochin-international-airport.html
 - [ ] (16 Dec) GMB Wednesday: take and upload 4 photos (turn into the property from the road, gate after dark, made-up bunk, rooftop in the morning)
 - [ ] (16 Dec) Answer for bike rental page: price per day, deposit, licence/ID, helmet
 - [ ] (16 Dec) Request indexing for /blog/blake-canadian-cyclist-mumbai-to-kerala-cowboy-dorms-part-1.html
