@@ -26,3 +26,4 @@
 - 2026-12-16 PR #37 merged on Anand's "Merge 37"; deploy OK (54e2e5f): backpackers hostel Kochi (Cochin) page.
 - 2026-12-16 PR #38 merged on Anand's "Merge 38"; deploy OK (894dcce): 4 destination guides from Cochin Airport.
 - 2026-12-16 PR #39 merged on Anand's "Merge 39"; deploy: completed success (1e3d3f6): taxi, tempo, bus, boat, bike options on 4 destination guides.
+- 2026-12-16 PR #40 merged on Anand's "Merge 40"; deploy: completed success (38220fa): Guruvayur, Athirappilly, Kalady/Malayattoor, Cherai guides.
