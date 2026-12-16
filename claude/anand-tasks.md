@@ -99,3 +99,4 @@
 - [ ] (16 Dec) Request indexing for the 4 destination guides
 - [x] (16 Dec) #39 merged
 - [ ] (16 Dec) Request indexing for the 4 destination guides (after #39)
+- [ ] (16 Dec) Merge #40; then Request indexing for the 4 new guides
