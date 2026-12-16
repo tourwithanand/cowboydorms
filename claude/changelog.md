@@ -24,3 +24,4 @@
 - 2026-12-11 PR #29: hourly / fresh-up page upgrade, sitemap, llms.txt (merged 11 Dec on Anand's "Merge 29"; deploy OK).
 - 2026-12-16 PR #36 merged on Anand's "Merge 36"; deploy OK (a8e66d7): hostels near Cochin International Airport facts, FAQs, links from 7 pages.
 - 2026-12-16 PR #37 merged on Anand's "Merge 37"; deploy OK (54e2e5f): backpackers hostel Kochi (Cochin) page.
+- 2026-12-16 PR #38 merged on Anand's "Merge 38"; deploy OK (894dcce): 4 destination guides from Cochin Airport.
