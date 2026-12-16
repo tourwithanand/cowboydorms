@@ -103,3 +103,7 @@ GSC (Windsor): last 7d 50 clicks, 4,933 impr, pos 6.8 vs 1-7 Dec 47 / 4,299 / 7.
 Did: PR #35 https://github.com/tourwithanand/cowboydorms/pull/35 new guide /blog/kerala-trip-from-kochi-airport-munnar-alleppey-thekkady.html (queue item 6 destinations; no distances/prices invented; bike rental price still unknown). Linked from blog index, sitemap, llms.txt, Ale story, one-night guide. Last deploy b86ce07 success. No open PRs at start. Nothing due for scoring (first 19 Dec).
 Next: Wed 16 Dec improve (TCS CTR or Aluva dormitory cluster); Fri/Sat: Chalakudy/Athirapally only if demand; bike rental page needs Anand's price/rules.
 Later 15 Dec: #35 MERGED, deploy OK (a63f4d2).
+## 2026-12-16 (Wed, improve + photos)
+GSC 7-13 Dec vs 30 Nov-6 Dec: 75 clicks (+38), 6,828 impr (+3,208). Best (15+ impr) 3.2 "st mary's arcade aluva". TCS page 2,159 impr/13 clicks/5.6; Sabarimala 1,119/6/8.6.
+Did: PR #36 https://github.com/tourwithanand/cowboydorms/pull/36 hostels near CIAL page + 7 internal links (subscribed). No open PRs at start. Nothing due for scoring (first 19 Dec). Blake story (b0dd68a) deployed OK: index request sent.
+Next: Thu 17 Dec new content (bike rental page needs price/rules; else Chalakudy/Athirapally).
