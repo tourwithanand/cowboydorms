@@ -23,3 +23,4 @@
 - 2026-12-10 PR #28: stay near Angamaly page + footer links, sitemap, llms.txt (merged 10 Dec on Anand's "Merge 28"; deploy OK).
 - 2026-12-11 PR #29: hourly / fresh-up page upgrade, sitemap, llms.txt (merged 11 Dec on Anand's "Merge 29"; deploy OK).
 - 2026-12-16 PR #36 merged on Anand's "Merge 36"; deploy OK (a8e66d7): hostels near Cochin International Airport facts, FAQs, links from 7 pages.
+- 2026-12-16 PR #37 merged on Anand's "Merge 37"; deploy OK (54e2e5f): backpackers hostel Kochi (Cochin) page.

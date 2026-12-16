@@ -16,4 +16,4 @@ Terms: room, stay, dorm, dormitory, hostel, accommodation, budget room, budget s
 - 2026-12-13 (PR #31): Sabarimala/Pamba nearest airport variants x (H1, quick answers, FAQ). Cochin airport "by flight" intent covered.
 - 2026-12-15 (PR #35, not merged): Kochi/Cochin airport: "stay before Munnar / Alleppey / Thekkady", bike rental mention, budget stay x (title, FAQ). Activity page now links to stay pages and back.
 - 2026-12-16 (PR #36, live 16 Dec): Cochin International Airport / Kochi airport (COK): hostel x (fact list, FAQs); 7 more pages link to the hostels page.
-- 2026-12-16 (PR #37, not merged): Kochi / Cochin: backpackers hostel x (title, H1, FAQ).
+- 2026-12-16 (PR #37, live 16 Dec): Kochi / Cochin: backpackers hostel x (title, H1, FAQ).

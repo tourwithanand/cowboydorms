@@ -29,3 +29,4 @@
 - (4 Dec 2026, Anand, per scheduled-task brief; REPLACES the 30 Nov "24x7 airport pickup" line) Airport DROP on request: Rs 100 bike, Rs 300 car. Never write 24x7 pickup or promise pickup. Open 24 hours: guests arrive any hour if they call/WhatsApp ahead; check-in 2 PM, check-out 11 AM; early / late-night / hourly on request, subject to availability.
 - (15 Dec, Anand) Guest in the 15 Dec photos/videos: Mr. Blake, 62. Media saved on branch guest-media (cowboydorms + tourwithanand-com). Unpublished; story and guest consent pending.
 - (16 Dec, Anand in chat) Many foreigners search only "Cochin" or "Kochi" as the place: target "backpackers hostel Cochin / Kochi" (site and GBP). Be honest that the property is near the airport, not in Fort Kochi.
+- (16 Dec, Anand in chat) Many travellers head to Fort Kochi, Munnar, Alleppey and Thekkady: the site should show up for those searches.

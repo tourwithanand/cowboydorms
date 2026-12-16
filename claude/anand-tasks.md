@@ -93,4 +93,5 @@
 - [ ] (16 Dec) GMB Wednesday: take and upload 4 photos (turn into the property from the road, gate after dark, made-up bunk, rooftop in the morning)
 - [ ] (16 Dec) Answer for bike rental page: price per day, deposit, licence/ID, helmet
 - [ ] (16 Dec) Request indexing for /blog/blake-canadian-cyclist-mumbai-to-kerala-cowboy-dorms-part-1.html
-- [ ] (16 Dec) Merge #37; then Request indexing for /backpackers-hostel-kochi-cochin.html
+- [x] (16 Dec) #37 merged, deploy OK (54e2e5f)
+- [ ] (16 Dec) Request indexing for /backpackers-hostel-kochi-cochin.html
