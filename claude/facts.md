@@ -31,3 +31,4 @@
 - (16 Dec, Anand in chat) Many foreigners search only "Cochin" or "Kochi" as the place: target "backpackers hostel Cochin / Kochi" (site and GBP). Be honest that the property is near the airport, not in Fort Kochi.
 - (16 Dec, Anand in chat) Many travellers head to Fort Kochi, Munnar, Alleppey and Thekkady: the site should show up for those searches.
 - (16 Dec, Anand in chat) Destination pages must link the matching Tour With Anand taxi pages from Kochi Airport (and tempo), and show other transport too: rented bike, buses, public services. ('Mumbai' in the message read as Munnar.)
+- (16 Dec, checked via Windsor) GA4 property 452897915 records only tourwithanand.com/.in hosts, no cowboydorms.com visits in 28 days. So it cannot measure Cowboy Dorms traffic or clicks; the 11 Dec note 'GA4 whatsapp_click 76, call_click 20' was not Cowboy Dorms data. Cowboy GA4 property: to find or set up.

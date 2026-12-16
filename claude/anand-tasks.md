@@ -101,3 +101,4 @@
 - [ ] (16 Dec) Request indexing for the 4 destination guides (after #39)
 - [x] (16 Dec) #40 merged
 - [ ] (16 Dec) Request indexing for the 4 new guides
+- [ ] (16 Dec) Analytics for cowboydorms.com: check analytics.google.com for its GA4 property; connect it in Windsor or set it up
