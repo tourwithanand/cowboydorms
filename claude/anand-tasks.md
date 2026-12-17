@@ -105,3 +105,4 @@
 - [ ] (17 Dec) Merge #41 soon (festival starts 24 Dec); then Request indexing for /blog/thiruvairanikulam-temple-nadathurappu-2026-27.html; GBP event post drafted
 - [ ] (17 Dec) Answer: bike rental price per day, deposit, licence/ID, helmet (needed for a bike rental page)
 - [x] (17 Dec) #41 merged, deploy OK (dee386d); Request indexing for /blog/thiruvairanikulam-temple-nadathurappu-2026-27.html (open); GBP festival post waiting for 'post'
+- [x] (17 Dec) Anand: 'Given url indexed' for /blog/thiruvairanikulam-temple-nadathurappu-2026-27.html (earlier 11-URL list not separately confirmed)
