@@ -104,3 +104,4 @@
 - [ ] (16 Dec) Analytics for cowboydorms.com: check analytics.google.com for its GA4 property; connect it in Windsor or set it up
 - [ ] (17 Dec) Merge #41 soon (festival starts 24 Dec); then Request indexing for /blog/thiruvairanikulam-temple-nadathurappu-2026-27.html; GBP event post drafted
 - [ ] (17 Dec) Answer: bike rental price per day, deposit, licence/ID, helmet (needed for a bike rental page)
+- [x] (17 Dec) #41 merged, deploy OK (dee386d); Request indexing for /blog/thiruvairanikulam-temple-nadathurappu-2026-27.html (open); GBP festival post waiting for 'post'
