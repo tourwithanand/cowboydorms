@@ -107,3 +107,9 @@ Later 15 Dec: #35 MERGED, deploy OK (a63f4d2).
 GSC 7-13 Dec vs 30 Nov-6 Dec: 75 clicks (+38), 6,828 impr (+3,208). Best (15+ impr) 3.2 "st mary's arcade aluva". TCS page 2,159 impr/13 clicks/5.6; Sabarimala 1,119/6/8.6.
 Did: PR #36 https://github.com/tourwithanand/cowboydorms/pull/36 hostels near CIAL page + 7 internal links (subscribed). No open PRs at start. Nothing due for scoring (first 19 Dec). Blake story (b0dd68a) deployed OK: index request sent.
 Next: Thu 17 Dec new content (bike rental page needs price/rules; else Chalakudy/Athirapally).
+## 2026-12-17 (Thu, new content)
+GSC (Windsor, data to 14 Dec): 8-14 Dec 73 clicks, 7,195 impr vs 1-7 Dec 47 / 4,299. 28d: TCS page 6,659 impr/47 clicks/6.5; Sabarimala page 3,836/19/8.8; "sabarimala nearest airport" 829/0/10.2; "hostels near cochin international airport" 107/0/19.6 (PR #30/#36 test, score Jan).
+Did: PR #41 https://github.com/tourwithanand/cowboydorms/pull/41 Thiruvairanikulam temple festival guide (24 Dec-4 Jan, time-sensitive). Bike rental page still needs price/rules. No open PRs at start. Nothing due for scoring (first 19 Dec). Last deploy 38220fa success.
+Note: official temple site fetch was not permitted in this unattended run; dates from Anweshanam (15 Dec) + Metro Vaartha; no timings/distances stated.
+Best 7d (15+ impr) 3.1 "st mary's arcade ion digital zone". PR #41 subscribed.
+Next: Fri 18 Dec improve + GBP profile check; Sat 19 Dec score E1/E2.
