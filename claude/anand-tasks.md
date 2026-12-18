@@ -109,3 +109,4 @@
 - [ ] (18 Dec) Merge #42 (TCS iON FAQs); then Request indexing for https://cowboydorms.com/stay-near-tcs-ion-digital-zone-aluva.html
 - [ ] (18 Dec) GMB Friday: paste new business description (draft sent) in GBP > Edit profile > Business information > Description
 - [ ] (18 Dec) Still open: bike rental price/rules, hourly price, metro-to-dorm km, Bing Webmaster, Cowboy GA4 property
+- [x] (18 Dec) #42 MERGED on Anand's 'Merge 42', deploy OK (f3b654d): Request indexing for https://cowboydorms.com/stay-near-tcs-ion-digital-zone-aluva.html

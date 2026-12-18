@@ -118,3 +118,4 @@ GSC (Windsor, data to 16 Dec) 10-16 Dec: 67 clicks, 6,690 impr, best daily pos 5
 Did: PR #42 https://github.com/tourwithanand/cowboydorms/pull/42 TCS iON page: 5 FAQs (Ernakulam/Kochi, photos, metro, night before, Ernakulam city) + links + description. No open PRs at start. Nothing due for scoring (first 19 Dec). Last deploy dee386d (#41) merged.
 GBP profile check: drafted description (previous check 11 Dec: description empty) - not live-verified today.
 Next: Sat 19 Dec score E1 (TCS) / E2 + new content (bike rental needs price/rules; else Chalakudy/Kalady).
+Later 18 Dec: #42 MERGED, deploy OK (f3b654d).
