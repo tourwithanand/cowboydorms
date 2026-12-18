@@ -106,3 +106,6 @@
 - [ ] (17 Dec) Answer: bike rental price per day, deposit, licence/ID, helmet (needed for a bike rental page)
 - [x] (17 Dec) #41 merged, deploy OK (dee386d); Request indexing for /blog/thiruvairanikulam-temple-nadathurappu-2026-27.html (open); GBP festival post PUBLISHED 17 Dec (GBP + Instagram)
 - [x] (17 Dec) Anand: 'Given url indexed' for /blog/thiruvairanikulam-temple-nadathurappu-2026-27.html (earlier 11-URL list not separately confirmed)
+- [ ] (18 Dec) Merge #42 (TCS iON FAQs); then Request indexing for https://cowboydorms.com/stay-near-tcs-ion-digital-zone-aluva.html
+- [ ] (18 Dec) GMB Friday: paste new business description (draft sent) in GBP > Edit profile > Business information > Description
+- [ ] (18 Dec) Still open: bike rental price/rules, hourly price, metro-to-dorm km, Bing Webmaster, Cowboy GA4 property

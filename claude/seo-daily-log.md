@@ -113,3 +113,8 @@ Did: PR #41 https://github.com/tourwithanand/cowboydorms/pull/41 Thiruvairanikul
 Note: official temple site fetch was not permitted in this unattended run; dates from Anweshanam (15 Dec) + Metro Vaartha; no timings/distances stated.
 Best 7d (15+ impr) 3.1 "st mary's arcade ion digital zone". PR #41 subscribed.
 Next: Fri 18 Dec improve + GBP profile check; Sat 19 Dec score E1/E2.
+## 2026-12-18 (Fri, improve + GBP profile check)
+GSC (Windsor, data to 16 Dec) 10-16 Dec: 67 clicks, 6,690 impr, best daily pos 5.2 vs 3-9 Dec 55 / 5,845. 28d: 42 clicks, 9,624 impr; TCS page 5,172 impr/25 clicks/6.2; Sabarimala page 2,564/2/9.5 ("sabarimala nearest airport" 829/0/10.2, left alone: PR #22/#31 still being scored); "ion digital zone ernakulam" 289/0/6.0; "...idz aluva photos" 143/1/6.0; "hostels near cochin international airport" 128/0/18.1.
+Did: PR #42 https://github.com/tourwithanand/cowboydorms/pull/42 TCS iON page: 5 FAQs (Ernakulam/Kochi, photos, metro, night before, Ernakulam city) + links + description. No open PRs at start. Nothing due for scoring (first 19 Dec). Last deploy dee386d (#41) merged.
+GBP profile check: drafted description (previous check 11 Dec: description empty) - not live-verified today.
+Next: Sat 19 Dec score E1 (TCS) / E2 + new content (bike rental needs price/rules; else Chalakudy/Kalady).

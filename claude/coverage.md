@@ -20,3 +20,4 @@ Terms: room, stay, dorm, dormitory, hostel, accommodation, budget room, budget s
 - 2026-12-16 (PR #38): destination guides from Cochin Airport: Fort Kochi, Munnar, Alleppey, Thekkady x.
 - 2026-12-16 (PR #40): Guruvayur, Athirappilly, Kalady/Malayattoor, Cherai guides x.
 - 2026-12-17 (PR #41): activity "temple visit / pilgrimage": Thiruvairanikulam Nadathurappu guide (links to Aluva station, dormitory, budget stay pages and back).
+- 18 Dec: Ernakulam/Kochi x exam centre wording added to TCS page FAQ (PR #42); "Ernakulam city" honesty FAQ links to /stay-in-ernakulam-kochi-near-airport.html
