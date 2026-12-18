@@ -1,15 +1,15 @@
 # Search Console summary (sc-domain:cowboydorms.com)
 
-This week: 2026-12-08 to 2026-12-14 · last week: 2026-12-01 to 2026-12-07
+This week: 2026-12-09 to 2026-12-15 · last week: 2026-12-02 to 2026-12-08
 
 ## Segment totals (all queries, this week / last week)
 
 | Segment | Impressions | Clicks |
 |---|---|---|
-| Stay near Cochin airport | 1063 / 1301 | 1 / 1 |
-| Hostel / dormitory | 429 / 347 | 7 / 5 |
-| Short / hourly stay | 43 / 19 | 0 / 0 |
-| Nearby places | 2033 / 566 | 15 / 5 |
+| Stay near Cochin airport | 788 / 1530 | 1 / 1 |
+| Hostel / dormitory | 442 / 336 | 6 / 5 |
+| Short / hourly stay | 41 / 28 | 0 / 0 |
+| Nearby places | 1891 / 942 | 10 / 11 |
 
 ## Stay near Cochin airport
 
@@ -29,8 +29,8 @@ This week: 2026-12-08 to 2026-12-14 · last week: 2026-12-01 to 2026-12-07
 | Keyword | Position (this / last) | Impressions (this / last) | Clicks (this / last) |
 |---|---|---|---|
 | hostel near cochin airport | - / - | - / - | - / - |
-| hostel near kochi airport | 1 / 1 | 3 / 2 | 0 / 0 |
-| dormitory near cochin airport | 2.3 / 3.7 | 3 / 3 | 0 / 0 |
+| hostel near kochi airport | 1 / 1 | 2 / 3 | 0 / 0 |
+| dormitory near cochin airport | 1.5 / 4 | 2 / 3 | 0 / 0 |
 | ac dormitory near cochin airport | - / - | - / - | - / - |
 | dorm near kochi airport | - / - | - / - | - / - |
 | backpackers hostel kochi | - / - | - / - | - / - |
@@ -41,7 +41,7 @@ This week: 2026-12-08 to 2026-12-14 · last week: 2026-12-01 to 2026-12-07
 
 | Keyword | Position (this / last) | Impressions (this / last) | Clicks (this / last) |
 |---|---|---|---|
-| hourly stay near cochin airport | 10 / 11.5 | 5 / 2 | 0 / 0 |
+| hourly stay near cochin airport | 10.7 / 10.2 | 3 / 4 | 0 / 0 |
 | hourly rooms near kochi airport | - / - | - / - | - / - |
 | transit stay cochin airport | - / - | - / - | - / - |
 | layover stay kochi airport | - / - | - / - | - / - |
@@ -61,28 +61,28 @@ This week: 2026-12-08 to 2026-12-14 · last week: 2026-12-01 to 2026-12-07
 
 ## Quick wins (position 8–20, last 7 days)
 
-- sabarimala nearest airport: position 9.2, 269 impressions
-- nearest airport to sabarimala: position 9.7, 185 impressions
-- sabarimala near airport: position 10.3, 86 impressions
-- hostels near cochin international airport: position 15.2, 55 impressions
-- st marys arcade keezhmad: position 8.2, 43 impressions
-- sabarimala nearby airport: position 9.2, 39 impressions
-- which airport is near to sabarimala: position 8.6, 29 impressions
-- airport near sabarimala temple: position 9.5, 28 impressions
-- sabarimala airport nearest: position 8.5, 28 impressions
+- sabarimala nearest airport: position 9.3, 171 impressions
+- nearest airport to sabarimala: position 9.7, 132 impressions
+- hostels near cochin international airport: position 14.5, 54 impressions
+- sabarimala near airport: position 10.4, 54 impressions
+- airport near sabarimala temple: position 9.6, 28 impressions
+- sabarimala nearby airport: position 9.4, 27 impressions
+- aluva kuttamassery exam centre: position 9.5, 26 impressions
+- kuttamassery keezhmadu aluva: position 9.1, 26 impressions
 - aluva dormitory: position 8.5, 24 impressions
-- nearest airport for sabarimala: position 10.0, 24 impressions
-- kuttamassery keezhmadu aluva: position 9.5, 21 impressions
-- aluva kuttamassery exam centre: position 11.6, 20 impressions
-- aluva metro dormitory: position 10.3, 20 impressions
-- aluva dormitory rooms near railway station: position 19.2, 18 impressions
+- sabarimala airport nearest: position 8.6, 21 impressions
+- aluva dormitory rooms near railway station: position 17.4, 20 impressions
+- which airport is near to sabarimala: position 9.1, 20 impressions
+- aluva metro dormitory: position 10.7, 19 impressions
+- nearest airport to sabarimala temple: position 8.1, 18 impressions
+- sabarimala temple nearest airport: position 8.9, 16 impressions
 
-Totals last 7 days: 23 clicks, 4199 impressions.
+Totals last 7 days: 17 clicks, 3812 impressions.
 
 ## Website enquiries (Google Analytics, same weeks)
 
-- form_start: 7 this week / 2 last week
-- Organic Search sessions this week: 101
+- form_start: 5 this week / 3 last week
+- Organic Search sessions this week: 91
 
 Top pages by enquiries (28 days):
 
