@@ -119,3 +119,7 @@ Did: PR #42 https://github.com/tourwithanand/cowboydorms/pull/42 TCS iON page: 5
 GBP profile check: drafted description (previous check 11 Dec: description empty) - not live-verified today.
 Next: Sat 19 Dec score E1 (TCS) / E2 + new content (bike rental needs price/rules; else Chalakudy/Kalady).
 Later 18 Dec: #42 MERGED, deploy OK (f3b654d).
+## 2026-12-19 (Sat, new content + GMB Q&A draft)
+GSC (Windsor, data to 17 Dec) 11-17 Dec: 72 clicks, 8,676 impr (17 Dec alone 2,706 impr = Thiruvairanikulam). 28d: "thiruvairanikulam virtual q booking 2026" 703 impr/2/9.2; "...online booking 2026" 282/0/9.1; "sabarimala nearest airport" 829/0/10.2; "ion digital zone ernakulam" 314/0/5.8; "hostels near cochin international airport" 130/0/18.1; TCS page 5,310/26/6.0.
+Did: PR #43 https://github.com/tourwithanand/cowboydorms/pull/43 interview/exam stay guide (queue item 6). Scored E1 WORKED, E2 NO CHANGE. Last deploy f3b654d (#42) success. No open PRs at start.
+Next: Sun 20 Dec improve (Thiruvairanikulam page pos 9 with ~1,000 impr; festival starts 24 Dec) + weekly GBP review. Bike rental page still needs Anand's price/rules.

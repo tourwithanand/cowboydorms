@@ -21,3 +21,4 @@ Terms: room, stay, dorm, dormitory, hostel, accommodation, budget room, budget s
 - 2026-12-16 (PR #40): Guruvayur, Athirappilly, Kalady/Malayattoor, Cherai guides x.
 - 2026-12-17 (PR #41): activity "temple visit / pilgrimage": Thiruvairanikulam Nadathurappu guide (links to Aluva station, dormitory, budget stay pages and back).
 - 18 Dec: Ernakulam/Kochi x exam centre wording added to TCS page FAQ (PR #42); "Ernakulam city" honesty FAQ links to /stay-in-ernakulam-kochi-near-airport.html
+- 2026-12-19: interview/exam stay guide (PR #43): Kochi/Aluva/Ernakulam x interview, job visit, exam, budget stay x (title, H1, FAQ); Infopark named (no distance). Linked from TCS + Ernakulam pages.
