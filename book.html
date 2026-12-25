@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a bed | Cowboy Dorms</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#fbf6ea;color:#2a1a0e}
+header{background:#3b2314;color:#fbf1dc;text-align:center;padding:26px 16px}h1{margin:0;font:700 28px Georgia,serif}header p{margin:6px 0 0;color:#e8b04b}
+main{max-width:420px;margin:0 auto;padding:16px}
+label{display:block;margin:14px 0 4px;font-weight:600}
+input{box-sizing:border-box;width:100%;padding:12px;font-size:16px;border:1px solid #c9b591;border-radius:8px;background:#fff}
+.total{margin:20px 0;padding:14px;border:2px solid #e8b04b;border-radius:10px;text-align:center;font-size:24px;font-weight:700}
+.total small{display:block;font-size:14px;font-weight:400}
+.pay{text-align:center}.pay img{width:100%;max-width:300px;border-radius:8px}
+button,.btn{display:block;box-sizing:border-box;width:100%;padding:14px;margin:12px 0;border:0;border-radius:8px;font-size:16px;font-weight:700;text-align:center;text-decoration:none}
+button{background:#1f7a4a;color:#fff}.btn{background:#3b2314;color:#fbf1dc}
+</style></head><body>
+<header><h1>COWBOY DORMS</h1><p>Premium AC dormitory · ₹600 per bed per night</p></header>
+<main><form id="f">
+<label for="n">Name</label><input id="n" required autocomplete="name">
+<label for="m">How many members?</label><input id="m" type="number" min="1" max="24" value="1" required>
+<label for="d">Check-in date</label><input id="d" type="date" required>
+<label for="k">How many nights? (1 to 7)</label><input id="k" type="number" min="1" max="7" value="1" required>
+<div class="total" aria-live="polite"><span id="t">₹600</span><small id="s">1 member × 1 night × ₹600</small></div>
+<div class="pay"><p><b>Pay with any UPI app</b></p><img id="q" alt="Cowboy Dorms UPI QR code">
+<a class="btn" id="save" download="Cowboy Dorms UPI QR.png">Save QR to phone</a>
+<p>Paying on this phone? Save the QR, then upload it in your UPI app.</p></div>
+<button type="submit">Send booking on WhatsApp</button>
+<p>Attach your payment screenshot in the chat. We confirm your bed after checking availability and payment.<br>Check-in 2 PM · Check-out 11 AM</p>
+</form></main>
+<script>
+var $=function(i){return document.getElementById(i)};
+var Q="1fd988c7f,104515141,1754b8e5d,174a0b65d,174aa8d5d,1058a9941,1fd55557f,b32400,146883025,18a8bb261,1fe13bafd,1aa4a50c9,115faba7b,fa78b92f,1be0eb2dd,f1f477b2,16f8e3149,1f116ffe5,e75fe305,1a12444f1,1642d9b41,7a49258b,1873563a9,10e366ba,1fdf863f2,1e6f315,1fd0b2559,104f03310,174978bfb,1746c5313,17533643f,1041210b8,1fdfa5109".split(",");
+var v=document.createElement("canvas");v.width=v.height=410;var x=v.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,410,410);x.fillStyle="#000";
+Q.forEach(function(h,r){var b=BigInt("0x"+h).toString(2).padStart(33,"0");for(var c=0;c<33;c++)if(b[c]=="1")x.fillRect((c+4)*10,(r+4)*10,10,10)});
+$("q").src=$("save").href=v.toDataURL("image/png");
+var now=new Date();$("d").min=new Date(now-now.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+function calc(){var m=Math.max(1,parseInt($("m").value)||1),k=Math.max(1,parseInt($("k").value)||1),t=m*k*600;
+$("t").textContent="₹"+t.toLocaleString("en-IN");$("s").textContent=m+(m>1?" members":" member")+" × "+k+(k>1?" nights":" night")+" × ₹600";return[m,k,t]}
+$("f").addEventListener("input",calc);
+$("f").addEventListener("submit",function(e){e.preventDefault();var c=calc();
+var x="Hi Cowboy Dorms, I want to book.\nName: "+$("n").value+"\nMembers: "+c[0]+"\nCheck-in: "+$("d").value.split("-").reverse().join("-")+"\nNights: "+c[1]+"\nTotal: ₹"+c[2]+"\nI will attach the payment screenshot.";
+location.href="https://wa.me/919446842216?text="+encodeURIComponent(x)});
+</script></body></html>
