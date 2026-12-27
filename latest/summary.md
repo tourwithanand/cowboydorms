@@ -1,15 +1,15 @@
 # Search Console summary (sc-domain:cowboydorms.com)
 
-This week: 2026-12-17 to 2026-12-23 · last week: 2026-12-10 to 2026-12-16
+This week: 2026-12-18 to 2026-12-24 · last week: 2026-12-11 to 2026-12-17
 
 ## Segment totals (all queries, this week / last week)
 
 | Segment | Impressions | Clicks |
 |---|---|---|
-| Stay near Cochin airport | 282 / 619 | 2 / 0 |
-| Hostel / dormitory | 456 / 470 | 9 / 6 |
-| Short / hourly stay | 21 / 39 | 0 / 0 |
-| Nearby places | 1718 / 1922 | 13 / 9 |
+| Stay near Cochin airport | 268 / 504 | 1 / 1 |
+| Hostel / dormitory | 481 / 459 | 8 / 5 |
+| Short / hourly stay | 22 / 40 | 0 / 0 |
+| Nearby places | 1626 / 1995 | 14 / 10 |
 
 ## Stay near Cochin airport
 
@@ -29,7 +29,7 @@ This week: 2026-12-17 to 2026-12-23 · last week: 2026-12-10 to 2026-12-16
 | Keyword | Position (this / last) | Impressions (this / last) | Clicks (this / last) |
 |---|---|---|---|
 | hostel near cochin airport | - / - | - / - | - / - |
-| hostel near kochi airport | 4.3 / 1 | 3 / 3 | 0 / 0 |
+| hostel near kochi airport | 4.3 / 1 | 3 / 2 | 0 / 0 |
 | dormitory near cochin airport | - / 1.5 | - / 2 | - / 0 |
 | ac dormitory near cochin airport | - / - | - / - | - / - |
 | dorm near kochi airport | - / - | - / - | - / - |
@@ -41,7 +41,7 @@ This week: 2026-12-17 to 2026-12-23 · last week: 2026-12-10 to 2026-12-16
 
 | Keyword | Position (this / last) | Impressions (this / last) | Clicks (this / last) |
 |---|---|---|---|
-| hourly stay near cochin airport | 12 / 10.7 | 1 / 3 | 0 / 0 |
+| hourly stay near cochin airport | - / 11 | - / 4 | - / 0 |
 | hourly rooms near kochi airport | - / - | - / - | - / - |
 | transit stay cochin airport | - / - | - / - | - / - |
 | layover stay kochi airport | - / - | - / - | - / - |
@@ -61,23 +61,23 @@ This week: 2026-12-17 to 2026-12-23 · last week: 2026-12-10 to 2026-12-16
 
 ## Quick wins (position 8–20, last 7 days)
 
-- thiruvairanikulam virtual q booking 2026: position 9.2, 875 impressions
-- thiruvairanikulam temple opening 2027: position 9.9, 446 impressions
-- thiruvairanikulam temple opening date 2026: position 9.9, 290 impressions
-- thiruvairanikulam temple opening 2026: position 9.9, 202 impressions
-- thiruvairanikulam temple opening date: position 8.8, 179 impressions
-- തിരുവൈരാണിക്കുളം നടതുറപ്പ് 2027: position 8.9, 164 impressions
-- thiruvairanikulam 2026 opening date: position 10.2, 125 impressions
-- thiruvairanikulam opening date 2026: position 9.8, 117 impressions
-- തിരുവൈരാണിക്കുളം നടതുറപ്പ് 2026: position 10.0, 111 impressions
-- thiruvairanikulam temple opening date 2026 malayalam: position 8.2, 103 impressions
-- thiruvairanikulam opening 2026: position 9.6, 89 impressions
-- thiruvairanikulam mahadeva temple opening date 2026: position 10.2, 63 impressions
-- 2026 thiruvairanikulam temple opening date: position 10.1, 45 impressions
-- thiruvairanikulam temple opening date 2027 malayalam: position 8.2, 36 impressions
-- aluva metro dormitory: position 8.8, 35 impressions
+- thiruvairanikulam temple opening 2027: position 10.3, 451 impressions
+- thiruvairanikulam temple opening 2026: position 10.5, 423 impressions
+- thiruvairanikulam temple opening date 2026: position 9.9, 293 impressions
+- thiruvairanikulam virtual q booking 2026: position 9.2, 178 impressions
+- thiruvairanikulam temple opening date: position 9.0, 151 impressions
+- thiruvairanikulam 2026 opening date: position 10.4, 141 impressions
+- thiruvairanikulam opening 2026: position 9.4, 118 impressions
+- thiruvairanikulam opening date 2026: position 10.1, 114 impressions
+- തിരുവൈരാണിക്കുളം നടതുറപ്പ് 2027: position 9.4, 109 impressions
+- thiruvairanikulam temple opening date 2026 malayalam: position 8.4, 95 impressions
+- തിരുവൈരാണിക്കുളം നടതുറപ്പ് 2026: position 9.9, 89 impressions
+- thiruvairanikulam mahadeva temple opening date 2026: position 10.1, 79 impressions
+- thiruvairanikulam parking booking: position 8.7, 52 impressions
+- 2026 thiruvairanikulam temple opening date: position 10.1, 49 impressions
+- dormitory aluva: position 8.5, 44 impressions
 
-Totals last 7 days: 41 clicks, 10694 impressions.
+Totals last 7 days: 46 clicks, 10780 impressions.
 
 ## Website enquiries (Google Analytics, same weeks)
 
@@ -86,5 +86,5 @@ Totals last 7 days: 41 clicks, 10694 impressions.
 
 Top pages by enquiries (28 days):
 
-- / – form_start: 12
+- / – form_start: 11
 - /dormitory-near-cochin-airport.html – form_start: 3
